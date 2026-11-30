@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - COVID-19 Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="logo">🌍 COVID Insights</div>
+        <div>
+            <a href="/">Home</a>
+            <a href="/visualization">Visualization</a>
+            <a href="/contact">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="form-container">
+            <h1> Get in Touch</h1>
+            <p>Have questions about our COVID-19 analysis? Contact us !</p>
+
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required placeholder="Justice Ded">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="justice@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="message-text">Your Message</label>
+                    <textarea id="message-text" name="message" required placeholder="Tell us what you think..."></textarea>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+            <div id="message"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p> COVID-19 Global Analysis.  Data Visualization Assignment 2.</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/contact.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,9207 @@
+{
+  "2020-01": [
+    {
+      "country": "Australia",
+      "continent": "Oceania",
+      "cases": 9,
+      "deaths": 0,
+      "population": 24598933
+    },
+    {
+      "country": "Canada",
+      "continent": "North America",
+      "cases": 4,
+      "deaths": 0,
+      "population": 36708083
+    },
+    {
+      "country": "Finland",
+      "continent": "Europe",
+      "cases": 1,
+      "deaths": 0,
+      "population": 5511303
+    },
+    {
+      "country": "France",
+      "continent": "Europe",
+      "cases": 5,
+      "deaths": 0,
+      "population": 67118648
+    },
+    {
+      "country": "India",
+      "continent": "Asia",
+      "cases": 1,
+      "deaths": 0,
+      "population": 1339180127
+    },
+    {
+      "country": "Italy",
+      "continent": "Europe",
+      "cases": 2,
+      "deaths": 0,
+      "population": 60551416
+    },
+    {
+      "country": "Japan",
+      "continent": "Asia",
+      "cases": 15,
+      "deaths": 0,
+      "population": 126785797
+    },
+    {
+      "country": "Malaysia",
+      "continent": "Asia",
+      "cases": 8,
+      "deaths": 0,
+      "population": 31624264
+    },
+    {
+      "country": "Nepal",
+      "continent": "Asia",
+      "cases": 1,
+      "deaths": 0,
+      "population": 29304998
+    },
+    {
+      "country": "Philippines",
+      "continent": "Asia",
+      "cases": 1,
+      "deaths": 0,
+      "population": 104918090
+    },
+    {
+      "country": "Russia",
+      "continent": "Asia",
+      "cases": 2,
+      "deaths": 0,
+      "population": 144495044
+    },
+    {
+      "country": "South Korea",
+      "continent": "Asia",
+      "cases": 11,
+      "deaths": 0,
+      "population": 51466201
+    },
+    {
+      "country": "Sri Lanka",
+      "continent": "Asia",
+      "cases": 1,
+      "deaths": 0,
+      "population": 21444000
+    },
+    {
+      "country": "Thailand",
+      "continent": "Asia",
+      "cases": 19,
+      "deaths": 0,
+      "population": 69037513
+    },
+    {
+      "country": "United Arab Emirates",
+      "continent": "Asia",
+      "cases": 4,
+      "deaths": 0,
+      "population": 9400145
+    },
+    {
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "cases": 2,
+      "deaths": 0,
+      "population": 66022273
+    },
+    {
+      "country": "United States",
+      "continent": "North America",
+      "cases": 8,
+      "deaths": 0,
+      "population": 325719178
+    },
+    {
+      "country": "Vietnam",
+      "continent": "Asia",
+      "cases": 2,
+      "deaths": 0,
+      "population": 95540800
+    }
+  ],
+  "2020-02": [
+    {
+      "country": "Algeria",
+      "continent": "Africa",
+      "cases": 1,
+      "deaths": 0,
+      "population": 41318142
+    },
+    {
+      "country": "Australia",
+      "continent": "Oceania",
+      "cases": 25,
+      "deaths": 0,
+      "population": 24598933
+    },
+    {
+      "country": "Austria",
+      "continent": "Europe",
+      "cases": 9,
+      "deaths": 0,
+      "population": 8809212
+    },
+    {
+      "country": "Bahrain",
+      "continent": "Asia",
+      "cases": 41,
+      "deaths": 0,
+      "population": 1492584
+    },
+    {
+      "country": "Belarus",
+      "continent": "Europe",
+      "cases": 1,
+      "deaths": 0,
+      "population": 9507875
+    },
+    {
+      "country": "Belgium",
+      "continent": "Europe",
+      "cases": 1,
+      "deaths": 0,
+      "population": 11372068
+    },
+    {
+      "country": "Canada",
+      "continent": "North America",
+      "cases": 20,
+      "deaths": 0,
+      "population": 36708083
+    },
+    {
+      "country": "Chile",
+      "continent": "South America",
+      "cases": 2,
+      "deaths": 0,
+      "population": 18054726
+    },
+    {
+      "country": "Croatia",
+      "continent": "Europe",
+      "cases": 6,
+      "deaths": 0,
+      "population": 4125700
+    },
+    {
+      "country": "Denmark",
+      "continent": "Europe",
+      "cases": 3,
+      "deaths": 0,
+      "population": 5769603
+    },
+    {
+      "country": "Estonia",
+      "continent": "Europe",
+      "cases": 1,
+      "deaths": 0,
+      "population": 1315480
+    },
+    {
+      "country": "Finland",
+      "continent": "Europe",
+      "cases": 3,
+      "deaths": 0,
+      "population": 5511303
+    },
+    {
+      "country": "France",
+      "continent": "Europe",
+      "cases": 100,
+      "deaths": 2,
+      "population": 67118648
+    },
+    {
+      "country": "Greece",
+      "continent": "Europe",
+      "cases": 4,
+      "deaths": 0,
+      "population": 10760421
+    },
+    {
+      "country": "Iceland",
+      "continent": "Europe",
+      "cases": 1,
+      "deaths": 0,
+      "population": 341284
+    },
+    {
+      "country": "India",
+      "continent": "Asia",
+      "cases": 3,
+      "deaths": 0,
+      "population": 1339180127
+    },
+    {
+      "country": "Iran",
+      "continent": "Asia",
+      "cases": 593,
+      "deaths": 43,
+      "population": 81162788
+    },
+    {
+      "country": "Iraq",
+      "continent": "Asia",
+      "cases": 13,
+      "deaths": 0,
+      "population": 38274618
+    },
+    {
+      "country": "Ireland",
+      "continent": "Europe",
+      "cases": 1,
+      "deaths": 0,
+      "population": 4813608
+    },
+    {
+      "country": "Israel",
+      "continent": "Asia",
+      "cases": 6,
+      "deaths": 0,
+      "population": 8712400
+    },
+    {
+      "country": "Italy",
+      "continent": "Europe",
+      "cases": 1128,
+      "deaths": 29,
+      "population": 60551416
+    },
+    {
+      "country": "Japan",
+      "continent": "Asia",
+      "cases": 245,
+      "deaths": 6,
+      "population": 126785797
+    },
+    {
+      "country": "Kuwait",
+      "continent": "Asia",
+      "cases": 45,
+      "deaths": 0,
+      "population": 4136528
+    },
+    {
+      "country": "Lithuania",
+      "continent": "Europe",
+      "cases": 1,
+      "deaths": 0,
+      "population": 2827721
+    },
+    {
+      "country": "Luxembourg",
+      "continent": "Europe",
+      "cases": 1,
+      "deaths": 0,
+      "population": 599449
+    },
+    {
+      "country": "Malaysia",
+      "continent": "Asia",
+      "cases": 25,
+      "deaths": 0,
+      "population": 31624264
+    },
+    {
+      "country": "Mexico",
+      "continent": "North America",
+      "cases": 4,
+      "deaths": 0,
+      "population": 129163276
+    },
+    {
+      "country": "Nepal",
+      "continent": "Asia",
+      "cases": 1,
+      "deaths": 0,
+      "population": 29304998
+    },
+    {
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "cases": 1,
+      "deaths": 0,
+      "population": 4793900
+    },
+    {
+      "country": "Nigeria",
+      "continent": "Africa",
+      "cases": 1,
+      "deaths": 0,
+      "population": 190886311
+    },
+    {
+      "country": "Norway",
+      "continent": "Europe",
+      "cases": 15,
+      "deaths": 0,
+      "population": 5282223
+    },
+    {
+      "country": "Oman",
+      "continent": "Asia",
+      "cases": 6,
+      "deaths": 0,
+      "population": 4636262
+    },
+    {
+      "country": "Pakistan",
+      "continent": "Asia",
+      "cases": 4,
+      "deaths": 0,
+      "population": 197015955
+    },
+    {
+      "country": "Philippines",
+      "continent": "Asia",
+      "cases": 3,
+      "deaths": 1,
+      "population": 104918090
+    },
+    {
+      "country": "Qatar",
+      "continent": "Asia",
+      "cases": 1,
+      "deaths": 0,
+      "population": 2639211
+    },
+    {
+      "country": "Romania",
+      "continent": "Europe",
+      "cases": 3,
+      "deaths": 0,
+      "population": 19586539
+    },
+    {
+      "country": "Russia",
+      "continent": "Asia",
+      "cases": 2,
+      "deaths": 0,
+      "population": 144495044
+    },
+    {
+      "country": "South Korea",
+      "continent": "Asia",
+      "cases": 3150,
+      "deaths": 16,
+      "population": 51466201
+    },
+    {
+      "country": "Sri Lanka",
+      "continent": "Asia",
+      "cases": 1,
+      "deaths": 0,
+      "population": 21444000
+    },
+    {
+      "country": "Sweden",
+      "continent": "Europe",
+      "cases": 14,
+      "deaths": 0,
+      "population": 10067744
+    },
+    {
+      "country": "Switzerland",
+      "continent": "Europe",
+      "cases": 18,
+      "deaths": 0,
+      "population": 8466017
+    },
+    {
+      "country": "Thailand",
+      "continent": "Asia",
+      "cases": 42,
+      "deaths": 0,
+      "population": 69037513
+    },
+    {
+      "country": "United Arab Emirates",
+      "continent": "Asia",
+      "cases": 21,
+      "deaths": 0,
+      "population": 9400145
+    },
+    {
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "cases": 61,
+      "deaths": 0,
+      "population": 66022273
+    },
+    {
+      "country": "United States",
+      "continent": "North America",
+      "cases": 25,
+      "deaths": 1,
+      "population": 325719178
+    },
+    {
+      "country": "Vietnam",
+      "continent": "Asia",
+      "cases": 16,
+      "deaths": 0,
+      "population": 95540800
+    }
+  ],
+  "2020-03": [
+    {
+      "country": "Albania",
+      "continent": "Europe",
+      "cases": 243,
+      "deaths": 15,
+      "population": 2873457
+    },
+    {
+      "country": "Algeria",
+      "continent": "Africa",
+      "cases": 716,
+      "deaths": 44,
+      "population": 41318142
+    },
+    {
+      "country": "Argentina",
+      "continent": "South America",
+      "cases": 1054,
+      "deaths": 27,
+      "population": 44271041
+    },
+    {
+      "country": "Armenia",
+      "continent": "Europe",
+      "cases": 532,
+      "deaths": 3,
+      "population": 2930450
+    },
+    {
+      "country": "Australia",
+      "continent": "Oceania",
+      "cases": 4559,
+      "deaths": 18,
+      "population": 24598933
+    },
+    {
+      "country": "Austria",
+      "continent": "Europe",
+      "cases": 10180,
+      "deaths": 128,
+      "population": 8809212
+    },
+    {
+      "country": "Bahrain",
+      "continent": "Asia",
+      "cases": 567,
+      "deaths": 4,
+      "population": 1492584
+    },
+    {
+      "country": "Bangladesh",
+      "continent": "Asia",
+      "cases": 51,
+      "deaths": 5,
+      "population": 164669751
+    },
+    {
+      "country": "Belarus",
+      "continent": "Europe",
+      "cases": 152,
+      "deaths": 1,
+      "population": 9507875
+    },
+    {
+      "country": "Belgium",
+      "continent": "Europe",
+      "cases": 12775,
+      "deaths": 705,
+      "population": 11372068
+    },
+    {
+      "country": "Bhutan",
+      "continent": "Asia",
+      "cases": 4,
+      "deaths": 0,
+      "population": 807610
+    },
+    {
+      "country": "Bolivia",
+      "continent": "South America",
+      "cases": 107,
+      "deaths": 6,
+      "population": 11051600
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "continent": "Europe",
+      "cases": 420,
+      "deaths": 13,
+      "population": 3507017
+    },
+    {
+      "country": "Bulgaria",
+      "continent": "Europe",
+      "cases": 399,
+      "deaths": 8,
+      "population": 7075991
+    },
+    {
+      "country": "Canada",
+      "continent": "North America",
+      "cases": 8527,
+      "deaths": 152,
+      "population": 36708083
+    },
+    {
+      "country": "Cape Verde",
+      "continent": "Africa",
+      "cases": 6,
+      "deaths": 1,
+      "population": 546388
+    },
+    {
+      "country": "Chile",
+      "continent": "South America",
+      "cases": 2844,
+      "deaths": 12,
+      "population": 18054726
+    },
+    {
+      "country": "Colombia",
+      "continent": "South America",
+      "cases": 906,
+      "deaths": 16,
+      "population": 49065615
+    },
+    {
+      "country": "Costa Rica",
+      "continent": "North America",
+      "cases": 347,
+      "deaths": 2,
+      "population": 4905769
+    },
+    {
+      "country": "Croatia",
+      "continent": "Europe",
+      "cases": 867,
+      "deaths": 6,
+      "population": 4125700
+    },
+    {
+      "country": "Cuba",
+      "continent": "North America",
+      "cases": 186,
+      "deaths": 6,
+      "population": 11484636
+    },
+    {
+      "country": "Cyprus",
+      "continent": "Europe",
+      "cases": 262,
+      "deaths": 8,
+      "population": 1179551
+    },
+    {
+      "country": "Denmark",
+      "continent": "Europe",
+      "cases": 3039,
+      "deaths": 90,
+      "population": 5769603
+    },
+    {
+      "country": "Dominican Republic",
+      "continent": "North America",
+      "cases": 1109,
+      "deaths": 51,
+      "population": 10766998
+    },
+    {
+      "country": "Ecuador",
+      "continent": "South America",
+      "cases": 2240,
+      "deaths": 75,
+      "population": 16624858
+    },
+    {
+      "country": "El Salvador",
+      "continent": "North America",
+      "cases": 32,
+      "deaths": 1,
+      "population": 6377853
+    },
+    {
+      "country": "Estonia",
+      "continent": "Europe",
+      "cases": 745,
+      "deaths": 4,
+      "population": 1315480
+    },
+    {
+      "country": "Ethiopia",
+      "continent": "Africa",
+      "cases": 26,
+      "deaths": 0,
+      "population": 104957438
+    },
+    {
+      "country": "Fiji",
+      "continent": "Oceania",
+      "cases": 5,
+      "deaths": 0,
+      "population": 905502
+    },
+    {
+      "country": "Finland",
+      "continent": "Europe",
+      "cases": 1418,
+      "deaths": 17,
+      "population": 5511303
+    },
+    {
+      "country": "France",
+      "continent": "Europe",
+      "cases": 52278,
+      "deaths": 3526,
+      "population": 67118648
+    },
+    {
+      "country": "Ghana",
+      "continent": "Africa",
+      "cases": 161,
+      "deaths": 5,
+      "population": 28833629
+    },
+    {
+      "country": "Greece",
+      "continent": "Europe",
+      "cases": 1314,
+      "deaths": 49,
+      "population": 10760421
+    },
+    {
+      "country": "Guatemala",
+      "continent": "North America",
+      "cases": 38,
+      "deaths": 1,
+      "population": 16913503
+    },
+    {
+      "country": "Hungary",
+      "continent": "Europe",
+      "cases": 492,
+      "deaths": 16,
+      "population": 9781127
+    },
+    {
+      "country": "Iceland",
+      "continent": "Europe",
+      "cases": 1135,
+      "deaths": 2,
+      "population": 341284
+    },
+    {
+      "country": "India",
+      "continent": "Asia",
+      "cases": 1397,
+      "deaths": 35,
+      "population": 1339180127
+    },
+    {
+      "country": "Indonesia",
+      "continent": "Asia",
+      "cases": 1528,
+      "deaths": 136,
+      "population": 263991379
+    },
+    {
+      "country": "Iran",
+      "continent": "Asia",
+      "cases": 44605,
+      "deaths": 2898,
+      "population": 81162788
+    },
+    {
+      "country": "Iraq",
+      "continent": "Asia",
+      "cases": 694,
+      "deaths": 50,
+      "population": 38274618
+    },
+    {
+      "country": "Ireland",
+      "continent": "Europe",
+      "cases": 3235,
+      "deaths": 71,
+      "population": 4813608
+    },
+    {
+      "country": "Israel",
+      "continent": "Asia",
+      "cases": 5717,
+      "deaths": 21,
+      "population": 8712400
+    },
+    {
+      "country": "Italy",
+      "continent": "Europe",
+      "cases": 105792,
+      "deaths": 12428,
+      "population": 60551416
+    },
+    {
+      "country": "Jamaica",
+      "continent": "North America",
+      "cases": 36,
+      "deaths": 1,
+      "population": 2890299
+    },
+    {
+      "country": "Japan",
+      "continent": "Asia",
+      "cases": 2255,
+      "deaths": 67,
+      "population": 126785797
+    },
+    {
+      "country": "Jordan",
+      "continent": "Asia",
+      "cases": 274,
+      "deaths": 5,
+      "population": 9702353
+    },
+    {
+      "country": "Kazakhstan",
+      "continent": "Asia",
+      "cases": 343,
+      "deaths": 2,
+      "population": 18037646
+    },
+    {
+      "country": "Kenya",
+      "continent": "Africa",
+      "cases": 59,
+      "deaths": 1,
+      "population": 49699862
+    },
+    {
+      "country": "Kuwait",
+      "continent": "Asia",
+      "cases": 289,
+      "deaths": 0,
+      "population": 4136528
+    },
+    {
+      "country": "Latvia",
+      "continent": "Europe",
+      "cases": 398,
+      "deaths": 0,
+      "population": 1940740
+    },
+    {
+      "country": "Libya",
+      "continent": "Africa",
+      "cases": 10,
+      "deaths": 0,
+      "population": 6374616
+    },
+    {
+      "country": "Lithuania",
+      "continent": "Europe",
+      "cases": 468,
+      "deaths": 4,
+      "population": 2827721
+    },
+    {
+      "country": "Luxembourg",
+      "continent": "Europe",
+      "cases": 2178,
+      "deaths": 23,
+      "population": 599449
+    },
+    {
+      "country": "Madagascar",
+      "continent": "Africa",
+      "cases": 57,
+      "deaths": 0,
+      "population": 25570895
+    },
+    {
+      "country": "Malaysia",
+      "continent": "Asia",
+      "cases": 2766,
+      "deaths": 43,
+      "population": 31624264
+    },
+    {
+      "country": "Malta",
+      "continent": "Europe",
+      "cases": 169,
+      "deaths": 0,
+      "population": 465292
+    },
+    {
+      "country": "Mauritania",
+      "continent": "Africa",
+      "cases": 6,
+      "deaths": 1,
+      "population": 4420184
+    },
+    {
+      "country": "Mexico",
+      "continent": "North America",
+      "cases": 1215,
+      "deaths": 29,
+      "population": 129163276
+    },
+    {
+      "country": "Mongolia",
+      "continent": "Asia",
+      "cases": 12,
+      "deaths": 0,
+      "population": 3075647
+    },
+    {
+      "country": "Morocco",
+      "continent": "Africa",
+      "cases": 617,
+      "deaths": 36,
+      "population": 35739580
+    },
+    {
+      "country": "Mozambique",
+      "continent": "Africa",
+      "cases": 8,
+      "deaths": 0,
+      "population": 29668834
+    },
+    {
+      "country": "Myanmar",
+      "continent": "Asia",
+      "cases": 15,
+      "deaths": 1,
+      "population": 53370609
+    },
+    {
+      "country": "Namibia",
+      "continent": "Africa",
+      "cases": 11,
+      "deaths": 0,
+      "population": 2533794
+    },
+    {
+      "country": "Nepal",
+      "continent": "Asia",
+      "cases": 5,
+      "deaths": 0,
+      "population": 29304998
+    },
+    {
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "cases": 647,
+      "deaths": 1,
+      "population": 4793900
+    },
+    {
+      "country": "Nigeria",
+      "continent": "Africa",
+      "cases": 135,
+      "deaths": 2,
+      "population": 190886311
+    },
+    {
+      "country": "Norway",
+      "continent": "Europe",
+      "cases": 4641,
+      "deaths": 39,
+      "population": 5282223
+    },
+    {
+      "country": "Oman",
+      "continent": "Asia",
+      "cases": 192,
+      "deaths": 1,
+      "population": 4636262
+    },
+    {
+      "country": "Pakistan",
+      "continent": "Asia",
+      "cases": 2118,
+      "deaths": 27,
+      "population": 197015955
+    },
+    {
+      "country": "Panama",
+      "continent": "North America",
+      "cases": 1181,
+      "deaths": 30,
+      "population": 4098587
+    },
+    {
+      "country": "Paraguay",
+      "continent": "South America",
+      "cases": 65,
+      "deaths": 3,
+      "population": 6811297
+    },
+    {
+      "country": "Peru",
+      "continent": "South America",
+      "cases": 1065,
+      "deaths": 30,
+      "population": 32165485
+    },
+    {
+      "country": "Philippines",
+      "continent": "Asia",
+      "cases": 2084,
+      "deaths": 88,
+      "population": 104918090
+    },
+    {
+      "country": "Poland",
+      "continent": "Europe",
+      "cases": 2311,
+      "deaths": 33,
+      "population": 37975841
+    },
+    {
+      "country": "Portugal",
+      "continent": "Europe",
+      "cases": 7443,
+      "deaths": 160,
+      "population": 10293718
+    },
+    {
+      "country": "Qatar",
+      "continent": "Asia",
+      "cases": 781,
+      "deaths": 2,
+      "population": 2639211
+    },
+    {
+      "country": "Romania",
+      "continent": "Europe",
+      "cases": 2245,
+      "deaths": 82,
+      "population": 19586539
+    },
+    {
+      "country": "Russia",
+      "continent": "Asia",
+      "cases": 2337,
+      "deaths": 17,
+      "population": 144495044
+    },
+    {
+      "country": "Rwanda",
+      "continent": "Africa",
+      "cases": 75,
+      "deaths": 0,
+      "population": 12208407
+    },
+    {
+      "country": "Saudi Arabia",
+      "continent": "Asia",
+      "cases": 1563,
+      "deaths": 10,
+      "population": 32938213
+    },
+    {
+      "country": "Senegal",
+      "continent": "Africa",
+      "cases": 175,
+      "deaths": 0,
+      "population": 15850567
+    },
+    {
+      "country": "Serbia",
+      "continent": "Europe",
+      "cases": 900,
+      "deaths": 16,
+      "population": 7022268
+    },
+    {
+      "country": "Slovakia",
+      "continent": "Europe",
+      "cases": 363,
+      "deaths": 0,
+      "population": 5439892
+    },
+    {
+      "country": "Slovenia",
+      "continent": "Europe",
+      "cases": 802,
+      "deaths": 15,
+      "population": 2066748
+    },
+    {
+      "country": "South Africa",
+      "continent": "Africa",
+      "cases": 1353,
+      "deaths": 5,
+      "population": 56717156
+    },
+    {
+      "country": "South Korea",
+      "continent": "Asia",
+      "cases": 9786,
+      "deaths": 162,
+      "population": 51466201
+    },
+    {
+      "country": "Sri Lanka",
+      "continent": "Asia",
+      "cases": 143,
+      "deaths": 2,
+      "population": 21444000
+    },
+    {
+      "country": "Sweden",
+      "continent": "Europe",
+      "cases": 4834,
+      "deaths": 385,
+      "population": 10067744
+    },
+    {
+      "country": "Switzerland",
+      "continent": "Europe",
+      "cases": 16605,
+      "deaths": 433,
+      "population": 8466017
+    },
+    {
+      "country": "Thailand",
+      "continent": "Asia",
+      "cases": 1651,
+      "deaths": 10,
+      "population": 69037513
+    },
+    {
+      "country": "Togo",
+      "continent": "Africa",
+      "cases": 34,
+      "deaths": 1,
+      "population": 7797694
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "continent": "North America",
+      "cases": 87,
+      "deaths": 3,
+      "population": 1369125
+    },
+    {
+      "country": "Tunisia",
+      "continent": "Africa",
+      "cases": 394,
+      "deaths": 10,
+      "population": 11532127
+    },
+    {
+      "country": "Turkey",
+      "continent": "Asia",
+      "cases": 13531,
+      "deaths": 214,
+      "population": 80745020
+    },
+    {
+      "country": "Uganda",
+      "continent": "Africa",
+      "cases": 44,
+      "deaths": 0,
+      "population": 42862958
+    },
+    {
+      "country": "Ukraine",
+      "continent": "Europe",
+      "cases": 645,
+      "deaths": 17,
+      "population": 44831159
+    },
+    {
+      "country": "United Arab Emirates",
+      "continent": "Asia",
+      "cases": 664,
+      "deaths": 6,
+      "population": 9400145
+    },
+    {
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "cases": 38815,
+      "deaths": 2457,
+      "population": 66022273
+    },
+    {
+      "country": "United States",
+      "continent": "North America",
+      "cases": 192301,
+      "deaths": 5334,
+      "population": 325719178
+    },
+    {
+      "country": "Uruguay",
+      "continent": "South America",
+      "cases": 338,
+      "deaths": 1,
+      "population": 3456750
+    },
+    {
+      "country": "Vietnam",
+      "continent": "Asia",
+      "cases": 212,
+      "deaths": 0,
+      "population": 95540800
+    },
+    {
+      "country": "Zambia",
+      "continent": "Africa",
+      "cases": 35,
+      "deaths": 0,
+      "population": 17094130
+    },
+    {
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "cases": 8,
+      "deaths": 1,
+      "population": 16529904
+    }
+  ],
+  "2020-04": [
+    {
+      "country": "Albania",
+      "continent": "Europe",
+      "cases": 773,
+      "deaths": 31,
+      "population": 2873457
+    },
+    {
+      "country": "Algeria",
+      "continent": "Africa",
+      "cases": 4006,
+      "deaths": 450,
+      "population": 41318142
+    },
+    {
+      "country": "Argentina",
+      "continent": "South America",
+      "cases": 4428,
+      "deaths": 218,
+      "population": 44271041
+    },
+    {
+      "country": "Armenia",
+      "continent": "Europe",
+      "cases": 2066,
+      "deaths": 32,
+      "population": 2930450
+    },
+    {
+      "country": "Australia",
+      "continent": "Oceania",
+      "cases": 6766,
+      "deaths": 93,
+      "population": 24598933
+    },
+    {
+      "country": "Austria",
+      "continent": "Europe",
+      "cases": 15452,
+      "deaths": 584,
+      "population": 8809212
+    },
+    {
+      "country": "Bahrain",
+      "continent": "Asia",
+      "cases": 3040,
+      "deaths": 8,
+      "population": 1492584
+    },
+    {
+      "country": "Bangladesh",
+      "continent": "Asia",
+      "cases": 7667,
+      "deaths": 168,
+      "population": 164669751
+    },
+    {
+      "country": "Belarus",
+      "continent": "Europe",
+      "cases": 14027,
+      "deaths": 89,
+      "population": 9507875
+    },
+    {
+      "country": "Belgium",
+      "continent": "Europe",
+      "cases": 48519,
+      "deaths": 7594,
+      "population": 11372068
+    },
+    {
+      "country": "Bhutan",
+      "continent": "Asia",
+      "cases": 7,
+      "deaths": 0,
+      "population": 807610
+    },
+    {
+      "country": "Bolivia",
+      "continent": "South America",
+      "cases": 1167,
+      "deaths": 62,
+      "population": 11051600
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "continent": "Europe",
+      "cases": 1757,
+      "deaths": 69,
+      "population": 3507017
+    },
+    {
+      "country": "Bulgaria",
+      "continent": "Europe",
+      "cases": 1506,
+      "deaths": 66,
+      "population": 7075991
+    },
+    {
+      "country": "Canada",
+      "continent": "North America",
+      "cases": 54457,
+      "deaths": 4179,
+      "population": 36708083
+    },
+    {
+      "country": "Cape Verde",
+      "continent": "Africa",
+      "cases": 121,
+      "deaths": 1,
+      "population": 546388
+    },
+    {
+      "country": "Chile",
+      "continent": "South America",
+      "cases": 17702,
+      "deaths": 227,
+      "population": 18054726
+    },
+    {
+      "country": "Colombia",
+      "continent": "South America",
+      "cases": 6507,
+      "deaths": 293,
+      "population": 49065615
+    },
+    {
+      "country": "Costa Rica",
+      "continent": "North America",
+      "cases": 719,
+      "deaths": 6,
+      "population": 4905769
+    },
+    {
+      "country": "Croatia",
+      "continent": "Europe",
+      "cases": 2076,
+      "deaths": 69,
+      "population": 4125700
+    },
+    {
+      "country": "Cuba",
+      "continent": "North America",
+      "cases": 1501,
+      "deaths": 61,
+      "population": 11484636
+    },
+    {
+      "country": "Cyprus",
+      "continent": "Europe",
+      "cases": 850,
+      "deaths": 15,
+      "population": 1179551
+    },
+    {
+      "country": "Denmark",
+      "continent": "Europe",
+      "cases": 9356,
+      "deaths": 452,
+      "population": 5769603
+    },
+    {
+      "country": "Dominican Republic",
+      "continent": "North America",
+      "cases": 6972,
+      "deaths": 301,
+      "population": 10766998
+    },
+    {
+      "country": "Ecuador",
+      "continent": "South America",
+      "cases": 24934,
+      "deaths": 900,
+      "population": 16624858
+    },
+    {
+      "country": "El Salvador",
+      "continent": "North America",
+      "cases": 395,
+      "deaths": 10,
+      "population": 6377853
+    },
+    {
+      "country": "Estonia",
+      "continent": "Europe",
+      "cases": 1689,
+      "deaths": 52,
+      "population": 1315480
+    },
+    {
+      "country": "Ethiopia",
+      "continent": "Africa",
+      "cases": 131,
+      "deaths": 3,
+      "population": 104957438
+    },
+    {
+      "country": "Fiji",
+      "continent": "Oceania",
+      "cases": 18,
+      "deaths": 0,
+      "population": 905502
+    },
+    {
+      "country": "Finland",
+      "continent": "Europe",
+      "cases": 4995,
+      "deaths": 211,
+      "population": 5511303
+    },
+    {
+      "country": "France",
+      "continent": "Europe",
+      "cases": 168861,
+      "deaths": 24349,
+      "population": 67118648
+    },
+    {
+      "country": "Ghana",
+      "continent": "Africa",
+      "cases": 2074,
+      "deaths": 17,
+      "population": 28833629
+    },
+    {
+      "country": "Greece",
+      "continent": "Europe",
+      "cases": 2591,
+      "deaths": 140,
+      "population": 10760421
+    },
+    {
+      "country": "Guatemala",
+      "continent": "North America",
+      "cases": 599,
+      "deaths": 16,
+      "population": 16913503
+    },
+    {
+      "country": "Hungary",
+      "continent": "Europe",
+      "cases": 2775,
+      "deaths": 312,
+      "population": 9781127
+    },
+    {
+      "country": "Iceland",
+      "continent": "Europe",
+      "cases": 1797,
+      "deaths": 10,
+      "population": 341284
+    },
+    {
+      "country": "India",
+      "continent": "Asia",
+      "cases": 34863,
+      "deaths": 1154,
+      "population": 1339180127
+    },
+    {
+      "country": "Indonesia",
+      "continent": "Asia",
+      "cases": 10118,
+      "deaths": 792,
+      "population": 263991379
+    },
+    {
+      "country": "Iran",
+      "continent": "Asia",
+      "cases": 94640,
+      "deaths": 6028,
+      "population": 81162788
+    },
+    {
+      "country": "Iraq",
+      "continent": "Asia",
+      "cases": 2085,
+      "deaths": 93,
+      "population": 38274618
+    },
+    {
+      "country": "Ireland",
+      "continent": "Europe",
+      "cases": 20612,
+      "deaths": 1232,
+      "population": 4813608
+    },
+    {
+      "country": "Israel",
+      "continent": "Asia",
+      "cases": 15896,
+      "deaths": 225,
+      "population": 8712400
+    },
+    {
+      "country": "Italy",
+      "continent": "Europe",
+      "cases": 205463,
+      "deaths": 27967,
+      "population": 60551416
+    },
+    {
+      "country": "Jamaica",
+      "continent": "North America",
+      "cases": 422,
+      "deaths": 8,
+      "population": 2890299
+    },
+    {
+      "country": "Japan",
+      "continent": "Asia",
+      "cases": 14284,
+      "deaths": 481,
+      "population": 126785797
+    },
+    {
+      "country": "Jordan",
+      "continent": "Asia",
+      "cases": 453,
+      "deaths": 8,
+      "population": 9702353
+    },
+    {
+      "country": "Kazakhstan",
+      "continent": "Asia",
+      "cases": 3402,
+      "deaths": 25,
+      "population": 18037646
+    },
+    {
+      "country": "Kenya",
+      "continent": "Africa",
+      "cases": 396,
+      "deaths": 17,
+      "population": 49699862
+    },
+    {
+      "country": "Kuwait",
+      "continent": "Asia",
+      "cases": 4024,
+      "deaths": 26,
+      "population": 4136528
+    },
+    {
+      "country": "Latvia",
+      "continent": "Europe",
+      "cases": 858,
+      "deaths": 15,
+      "population": 1940740
+    },
+    {
+      "country": "Libya",
+      "continent": "Africa",
+      "cases": 61,
+      "deaths": 3,
+      "population": 6374616
+    },
+    {
+      "country": "Lithuania",
+      "continent": "Europe",
+      "cases": 1375,
+      "deaths": 32,
+      "population": 2827721
+    },
+    {
+      "country": "Luxembourg",
+      "continent": "Europe",
+      "cases": 3784,
+      "deaths": 90,
+      "population": 599449
+    },
+    {
+      "country": "Madagascar",
+      "continent": "Africa",
+      "cases": 128,
+      "deaths": 0,
+      "population": 25570895
+    },
+    {
+      "country": "Malawi",
+      "continent": "Africa",
+      "cases": 37,
+      "deaths": 3,
+      "population": 18622104
+    },
+    {
+      "country": "Malaysia",
+      "continent": "Asia",
+      "cases": 6002,
+      "deaths": 102,
+      "population": 31624264
+    },
+    {
+      "country": "Malta",
+      "continent": "Europe",
+      "cases": 465,
+      "deaths": 4,
+      "population": 465292
+    },
+    {
+      "country": "Mauritania",
+      "continent": "Africa",
+      "cases": 8,
+      "deaths": 1,
+      "population": 4420184
+    },
+    {
+      "country": "Mexico",
+      "continent": "North America",
+      "cases": 19224,
+      "deaths": 1859,
+      "population": 129163276
+    },
+    {
+      "country": "Mongolia",
+      "continent": "Asia",
+      "cases": 38,
+      "deaths": 0,
+      "population": 3075647
+    },
+    {
+      "country": "Morocco",
+      "continent": "Africa",
+      "cases": 4423,
+      "deaths": 170,
+      "population": 35739580
+    },
+    {
+      "country": "Mozambique",
+      "continent": "Africa",
+      "cases": 76,
+      "deaths": 0,
+      "population": 29668834
+    },
+    {
+      "country": "Myanmar",
+      "continent": "Asia",
+      "cases": 151,
+      "deaths": 6,
+      "population": 53370609
+    },
+    {
+      "country": "Namibia",
+      "continent": "Africa",
+      "cases": 16,
+      "deaths": 0,
+      "population": 2533794
+    },
+    {
+      "country": "Nepal",
+      "continent": "Asia",
+      "cases": 57,
+      "deaths": 0,
+      "population": 29304998
+    },
+    {
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "cases": 1479,
+      "deaths": 19,
+      "population": 4793900
+    },
+    {
+      "country": "Nigeria",
+      "continent": "Africa",
+      "cases": 1932,
+      "deaths": 58,
+      "population": 190886311
+    },
+    {
+      "country": "Norway",
+      "continent": "Europe",
+      "cases": 7738,
+      "deaths": 210,
+      "population": 5282223
+    },
+    {
+      "country": "Oman",
+      "continent": "Asia",
+      "cases": 2348,
+      "deaths": 11,
+      "population": 4636262
+    },
+    {
+      "country": "Pakistan",
+      "continent": "Asia",
+      "cases": 18114,
+      "deaths": 417,
+      "population": 197015955
+    },
+    {
+      "country": "Panama",
+      "continent": "North America",
+      "cases": 6532,
+      "deaths": 188,
+      "population": 4098587
+    },
+    {
+      "country": "Paraguay",
+      "continent": "South America",
+      "cases": 266,
+      "deaths": 10,
+      "population": 6811297
+    },
+    {
+      "country": "Peru",
+      "continent": "South America",
+      "cases": 36976,
+      "deaths": 1051,
+      "population": 32165485
+    },
+    {
+      "country": "Philippines",
+      "continent": "Asia",
+      "cases": 8488,
+      "deaths": 568,
+      "population": 104918090
+    },
+    {
+      "country": "Poland",
+      "continent": "Europe",
+      "cases": 12877,
+      "deaths": 644,
+      "population": 37975841
+    },
+    {
+      "country": "Portugal",
+      "continent": "Europe",
+      "cases": 25045,
+      "deaths": 989,
+      "population": 10293718
+    },
+    {
+      "country": "Qatar",
+      "continent": "Asia",
+      "cases": 13409,
+      "deaths": 10,
+      "population": 2639211
+    },
+    {
+      "country": "Romania",
+      "continent": "Europe",
+      "cases": 12240,
+      "deaths": 717,
+      "population": 19586539
+    },
+    {
+      "country": "Russia",
+      "continent": "Asia",
+      "cases": 106498,
+      "deaths": 1073,
+      "population": 144495044
+    },
+    {
+      "country": "Rwanda",
+      "continent": "Africa",
+      "cases": 243,
+      "deaths": 0,
+      "population": 12208407
+    },
+    {
+      "country": "Saudi Arabia",
+      "continent": "Asia",
+      "cases": 22753,
+      "deaths": 162,
+      "population": 32938213
+    },
+    {
+      "country": "Senegal",
+      "continent": "Africa",
+      "cases": 933,
+      "deaths": 9,
+      "population": 15850567
+    },
+    {
+      "country": "Serbia",
+      "continent": "Europe",
+      "cases": 9009,
+      "deaths": 179,
+      "population": 7022268
+    },
+    {
+      "country": "Slovakia",
+      "continent": "Europe",
+      "cases": 1396,
+      "deaths": 23,
+      "population": 5439892
+    },
+    {
+      "country": "Slovenia",
+      "continent": "Europe",
+      "cases": 1429,
+      "deaths": 91,
+      "population": 2066748
+    },
+    {
+      "country": "South Africa",
+      "continent": "Africa",
+      "cases": 5647,
+      "deaths": 103,
+      "population": 56717156
+    },
+    {
+      "country": "South Korea",
+      "continent": "Asia",
+      "cases": 10774,
+      "deaths": 248,
+      "population": 51466201
+    },
+    {
+      "country": "Sri Lanka",
+      "continent": "Asia",
+      "cases": 663,
+      "deaths": 7,
+      "population": 21444000
+    },
+    {
+      "country": "Sweden",
+      "continent": "Europe",
+      "cases": 21601,
+      "deaths": 2586,
+      "population": 10067744
+    },
+    {
+      "country": "Switzerland",
+      "continent": "Europe",
+      "cases": 29586,
+      "deaths": 1737,
+      "population": 8466017
+    },
+    {
+      "country": "Thailand",
+      "continent": "Asia",
+      "cases": 2954,
+      "deaths": 54,
+      "population": 69037513
+    },
+    {
+      "country": "Togo",
+      "continent": "Africa",
+      "cases": 116,
+      "deaths": 9,
+      "population": 7797694
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "continent": "North America",
+      "cases": 116,
+      "deaths": 8,
+      "population": 1369125
+    },
+    {
+      "country": "Tunisia",
+      "continent": "Africa",
+      "cases": 994,
+      "deaths": 41,
+      "population": 11532127
+    },
+    {
+      "country": "Turkey",
+      "continent": "Asia",
+      "cases": 120204,
+      "deaths": 3174,
+      "population": 80745020
+    },
+    {
+      "country": "Uganda",
+      "continent": "Africa",
+      "cases": 83,
+      "deaths": 0,
+      "population": 42862958
+    },
+    {
+      "country": "Ukraine",
+      "continent": "Europe",
+      "cases": 10406,
+      "deaths": 261,
+      "population": 44831159
+    },
+    {
+      "country": "United Arab Emirates",
+      "continent": "Asia",
+      "cases": 12481,
+      "deaths": 105,
+      "population": 9400145
+    },
+    {
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "cases": 178771,
+      "deaths": 26754,
+      "population": 66022273
+    },
+    {
+      "country": "United States",
+      "continent": "North America",
+      "cases": 1081019,
+      "deaths": 66350,
+      "population": 325719178
+    },
+    {
+      "country": "Uruguay",
+      "continent": "South America",
+      "cases": 643,
+      "deaths": 17,
+      "population": 3456750
+    },
+    {
+      "country": "Vietnam",
+      "continent": "Asia",
+      "cases": 270,
+      "deaths": 0,
+      "population": 95540800
+    },
+    {
+      "country": "Zambia",
+      "continent": "Africa",
+      "cases": 106,
+      "deaths": 3,
+      "population": 17094130
+    },
+    {
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "cases": 40,
+      "deaths": 4,
+      "population": 16529904
+    }
+  ],
+  "2020-05": [
+    {
+      "country": "Albania",
+      "continent": "Europe",
+      "cases": 1137,
+      "deaths": 33,
+      "population": 2873457
+    },
+    {
+      "country": "Algeria",
+      "continent": "Africa",
+      "cases": 9394,
+      "deaths": 653,
+      "population": 41318142
+    },
+    {
+      "country": "Argentina",
+      "continent": "South America",
+      "cases": 16851,
+      "deaths": 539,
+      "population": 44271041
+    },
+    {
+      "country": "Armenia",
+      "continent": "Europe",
+      "cases": 9282,
+      "deaths": 131,
+      "population": 2930450
+    },
+    {
+      "country": "Australia",
+      "continent": "Oceania",
+      "cases": 7202,
+      "deaths": 103,
+      "population": 24598933
+    },
+    {
+      "country": "Austria",
+      "continent": "Europe",
+      "cases": 16731,
+      "deaths": 668,
+      "population": 8809212
+    },
+    {
+      "country": "Bahrain",
+      "continent": "Asia",
+      "cases": 11398,
+      "deaths": 19,
+      "population": 1492584
+    },
+    {
+      "country": "Bangladesh",
+      "continent": "Asia",
+      "cases": 47153,
+      "deaths": 650,
+      "population": 164669751
+    },
+    {
+      "country": "Belarus",
+      "continent": "Europe",
+      "cases": 42556,
+      "deaths": 235,
+      "population": 9507875
+    },
+    {
+      "country": "Belgium",
+      "continent": "Europe",
+      "cases": 58381,
+      "deaths": 9467,
+      "population": 11372068
+    },
+    {
+      "country": "Bhutan",
+      "continent": "Asia",
+      "cases": 43,
+      "deaths": 0,
+      "population": 807610
+    },
+    {
+      "country": "Bolivia",
+      "continent": "South America",
+      "cases": 9982,
+      "deaths": 313,
+      "population": 11051600
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "continent": "Europe",
+      "cases": 2510,
+      "deaths": 153,
+      "population": 3507017
+    },
+    {
+      "country": "Bulgaria",
+      "continent": "Europe",
+      "cases": 2513,
+      "deaths": 140,
+      "population": 7075991
+    },
+    {
+      "country": "Canada",
+      "continent": "North America",
+      "cases": 92479,
+      "deaths": 7906,
+      "population": 36708083
+    },
+    {
+      "country": "Cape Verde",
+      "continent": "Africa",
+      "cases": 435,
+      "deaths": 4,
+      "population": 546388
+    },
+    {
+      "country": "Chile",
+      "continent": "South America",
+      "cases": 123550,
+      "deaths": 1054,
+      "population": 18054726
+    },
+    {
+      "country": "Colombia",
+      "continent": "South America",
+      "cases": 29383,
+      "deaths": 939,
+      "population": 49065615
+    },
+    {
+      "country": "Costa Rica",
+      "continent": "North America",
+      "cases": 1056,
+      "deaths": 10,
+      "population": 4905769
+    },
+    {
+      "country": "Croatia",
+      "continent": "Europe",
+      "cases": 2246,
+      "deaths": 103,
+      "population": 4125700
+    },
+    {
+      "country": "Cuba",
+      "continent": "North America",
+      "cases": 2045,
+      "deaths": 83,
+      "population": 11484636
+    },
+    {
+      "country": "Cyprus",
+      "continent": "Europe",
+      "cases": 944,
+      "deaths": 17,
+      "population": 1179551
+    },
+    {
+      "country": "Denmark",
+      "continent": "Europe",
+      "cases": 11869,
+      "deaths": 574,
+      "population": 5769603
+    },
+    {
+      "country": "Dominican Republic",
+      "continent": "North America",
+      "cases": 17285,
+      "deaths": 502,
+      "population": 10766998
+    },
+    {
+      "country": "Ecuador",
+      "continent": "South America",
+      "cases": 39098,
+      "deaths": 3358,
+      "population": 16624858
+    },
+    {
+      "country": "El Salvador",
+      "continent": "North America",
+      "cases": 2517,
+      "deaths": 46,
+      "population": 6377853
+    },
+    {
+      "country": "Estonia",
+      "continent": "Europe",
+      "cases": 1869,
+      "deaths": 68,
+      "population": 1315480
+    },
+    {
+      "country": "Ethiopia",
+      "continent": "Africa",
+      "cases": 1172,
+      "deaths": 11,
+      "population": 104957438
+    },
+    {
+      "country": "Fiji",
+      "continent": "Oceania",
+      "cases": 18,
+      "deaths": 0,
+      "population": 905502
+    },
+    {
+      "country": "Finland",
+      "continent": "Europe",
+      "cases": 6859,
+      "deaths": 320,
+      "population": 5511303
+    },
+    {
+      "country": "France",
+      "continent": "Europe",
+      "cases": 190975,
+      "deaths": 28805,
+      "population": 67118648
+    },
+    {
+      "country": "Ghana",
+      "continent": "Africa",
+      "cases": 8070,
+      "deaths": 36,
+      "population": 28833629
+    },
+    {
+      "country": "Greece",
+      "continent": "Europe",
+      "cases": 2917,
+      "deaths": 175,
+      "population": 10760421
+    },
+    {
+      "country": "Guatemala",
+      "continent": "North America",
+      "cases": 5087,
+      "deaths": 108,
+      "population": 16913503
+    },
+    {
+      "country": "Hungary",
+      "continent": "Europe",
+      "cases": 3876,
+      "deaths": 526,
+      "population": 9781127
+    },
+    {
+      "country": "Iceland",
+      "continent": "Europe",
+      "cases": 1806,
+      "deaths": 10,
+      "population": 341284
+    },
+    {
+      "country": "India",
+      "continent": "Asia",
+      "cases": 190609,
+      "deaths": 5408,
+      "population": 1339180127
+    },
+    {
+      "country": "Indonesia",
+      "continent": "Asia",
+      "cases": 26473,
+      "deaths": 1613,
+      "population": 263991379
+    },
+    {
+      "country": "Iran",
+      "continent": "Asia",
+      "cases": 151466,
+      "deaths": 7797,
+      "population": 81162788
+    },
+    {
+      "country": "Iraq",
+      "continent": "Asia",
+      "cases": 6439,
+      "deaths": 205,
+      "population": 38274618
+    },
+    {
+      "country": "Ireland",
+      "continent": "Europe",
+      "cases": 24990,
+      "deaths": 1652,
+      "population": 4813608
+    },
+    {
+      "country": "Israel",
+      "continent": "Asia",
+      "cases": 17079,
+      "deaths": 287,
+      "population": 8712400
+    },
+    {
+      "country": "Italy",
+      "continent": "Europe",
+      "cases": 232997,
+      "deaths": 33415,
+      "population": 60551416
+    },
+    {
+      "country": "Jamaica",
+      "continent": "North America",
+      "cases": 586,
+      "deaths": 9,
+      "population": 2890299
+    },
+    {
+      "country": "Japan",
+      "continent": "Asia",
+      "cases": 16751,
+      "deaths": 898,
+      "population": 126785797
+    },
+    {
+      "country": "Jordan",
+      "continent": "Asia",
+      "cases": 739,
+      "deaths": 9,
+      "population": 9702353
+    },
+    {
+      "country": "Kazakhstan",
+      "continent": "Asia",
+      "cases": 10858,
+      "deaths": 40,
+      "population": 18037646
+    },
+    {
+      "country": "Kenya",
+      "continent": "Africa",
+      "cases": 1962,
+      "deaths": 64,
+      "population": 49699862
+    },
+    {
+      "country": "Kuwait",
+      "continent": "Asia",
+      "cases": 27043,
+      "deaths": 212,
+      "population": 4136528
+    },
+    {
+      "country": "Latvia",
+      "continent": "Europe",
+      "cases": 1066,
+      "deaths": 24,
+      "population": 1940740
+    },
+    {
+      "country": "Libya",
+      "continent": "Africa",
+      "cases": 156,
+      "deaths": 5,
+      "population": 6374616
+    },
+    {
+      "country": "Lithuania",
+      "continent": "Europe",
+      "cases": 1667,
+      "deaths": 54,
+      "population": 2827721
+    },
+    {
+      "country": "Luxembourg",
+      "continent": "Europe",
+      "cases": 4018,
+      "deaths": 110,
+      "population": 599449
+    },
+    {
+      "country": "Madagascar",
+      "continent": "Africa",
+      "cases": 771,
+      "deaths": 6,
+      "population": 25570895
+    },
+    {
+      "country": "Malawi",
+      "continent": "Africa",
+      "cases": 284,
+      "deaths": 4,
+      "population": 18622104
+    },
+    {
+      "country": "Malaysia",
+      "continent": "Asia",
+      "cases": 7819,
+      "deaths": 115,
+      "population": 31624264
+    },
+    {
+      "country": "Malta",
+      "continent": "Europe",
+      "cases": 618,
+      "deaths": 9,
+      "population": 465292
+    },
+    {
+      "country": "Mauritania",
+      "continent": "Africa",
+      "cases": 530,
+      "deaths": 23,
+      "population": 4420184
+    },
+    {
+      "country": "Mexico",
+      "continent": "North America",
+      "cases": 90664,
+      "deaths": 9930,
+      "population": 129163276
+    },
+    {
+      "country": "Mongolia",
+      "continent": "Asia",
+      "cases": 179,
+      "deaths": 0,
+      "population": 3075647
+    },
+    {
+      "country": "Morocco",
+      "continent": "Africa",
+      "cases": 7807,
+      "deaths": 205,
+      "population": 35739580
+    },
+    {
+      "country": "Mozambique",
+      "continent": "Africa",
+      "cases": 254,
+      "deaths": 2,
+      "population": 29668834
+    },
+    {
+      "country": "Myanmar",
+      "continent": "Asia",
+      "cases": 224,
+      "deaths": 6,
+      "population": 53370609
+    },
+    {
+      "country": "Namibia",
+      "continent": "Africa",
+      "cases": 24,
+      "deaths": 0,
+      "population": 2533794
+    },
+    {
+      "country": "Nepal",
+      "continent": "Asia",
+      "cases": 1572,
+      "deaths": 8,
+      "population": 29304998
+    },
+    {
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "cases": 1504,
+      "deaths": 22,
+      "population": 4793900
+    },
+    {
+      "country": "Nigeria",
+      "continent": "Africa",
+      "cases": 10162,
+      "deaths": 287,
+      "population": 190886311
+    },
+    {
+      "country": "Norway",
+      "continent": "Europe",
+      "cases": 8440,
+      "deaths": 236,
+      "population": 5282223
+    },
+    {
+      "country": "Oman",
+      "continent": "Asia",
+      "cases": 11437,
+      "deaths": 49,
+      "population": 4636262
+    },
+    {
+      "country": "Pakistan",
+      "continent": "Asia",
+      "cases": 72460,
+      "deaths": 1543,
+      "population": 197015955
+    },
+    {
+      "country": "Panama",
+      "continent": "North America",
+      "cases": 13463,
+      "deaths": 336,
+      "population": 4098587
+    },
+    {
+      "country": "Paraguay",
+      "continent": "South America",
+      "cases": 986,
+      "deaths": 11,
+      "population": 6811297
+    },
+    {
+      "country": "Peru",
+      "continent": "South America",
+      "cases": 164476,
+      "deaths": 4506,
+      "population": 32165485
+    },
+    {
+      "country": "Philippines",
+      "continent": "Asia",
+      "cases": 18086,
+      "deaths": 957,
+      "population": 104918090
+    },
+    {
+      "country": "Poland",
+      "continent": "Europe",
+      "cases": 23786,
+      "deaths": 1064,
+      "population": 37975841
+    },
+    {
+      "country": "Portugal",
+      "continent": "Europe",
+      "cases": 32500,
+      "deaths": 1410,
+      "population": 10293718
+    },
+    {
+      "country": "Qatar",
+      "continent": "Asia",
+      "cases": 56910,
+      "deaths": 38,
+      "population": 2639211
+    },
+    {
+      "country": "Romania",
+      "continent": "Europe",
+      "cases": 19257,
+      "deaths": 1266,
+      "population": 19586539
+    },
+    {
+      "country": "Russia",
+      "continent": "Asia",
+      "cases": 405843,
+      "deaths": 4693,
+      "population": 144495044
+    },
+    {
+      "country": "Rwanda",
+      "continent": "Africa",
+      "cases": 370,
+      "deaths": 1,
+      "population": 12208407
+    },
+    {
+      "country": "Saudi Arabia",
+      "continent": "Asia",
+      "cases": 85261,
+      "deaths": 503,
+      "population": 32938213
+    },
+    {
+      "country": "Senegal",
+      "continent": "Africa",
+      "cases": 3645,
+      "deaths": 42,
+      "population": 15850567
+    },
+    {
+      "country": "Serbia",
+      "continent": "Europe",
+      "cases": 11412,
+      "deaths": 243,
+      "population": 7022268
+    },
+    {
+      "country": "Slovakia",
+      "continent": "Europe",
+      "cases": 1521,
+      "deaths": 28,
+      "population": 5439892
+    },
+    {
+      "country": "Slovenia",
+      "continent": "Europe",
+      "cases": 1473,
+      "deaths": 108,
+      "population": 2066748
+    },
+    {
+      "country": "South Africa",
+      "continent": "Africa",
+      "cases": 32683,
+      "deaths": 683,
+      "population": 56717156
+    },
+    {
+      "country": "South Korea",
+      "continent": "Asia",
+      "cases": 11503,
+      "deaths": 271,
+      "population": 51466201
+    },
+    {
+      "country": "Sri Lanka",
+      "continent": "Asia",
+      "cases": 1633,
+      "deaths": 10,
+      "population": 21444000
+    },
+    {
+      "country": "Sweden",
+      "continent": "Europe",
+      "cases": 38661,
+      "deaths": 4395,
+      "population": 10067744
+    },
+    {
+      "country": "Switzerland",
+      "continent": "Europe",
+      "cases": 30862,
+      "deaths": 1920,
+      "population": 8466017
+    },
+    {
+      "country": "Thailand",
+      "continent": "Asia",
+      "cases": 3081,
+      "deaths": 57,
+      "population": 69037513
+    },
+    {
+      "country": "Togo",
+      "continent": "Africa",
+      "cases": 442,
+      "deaths": 13,
+      "population": 7797694
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "continent": "North America",
+      "cases": 117,
+      "deaths": 8,
+      "population": 1369125
+    },
+    {
+      "country": "Tunisia",
+      "continent": "Africa",
+      "cases": 1077,
+      "deaths": 48,
+      "population": 11532127
+    },
+    {
+      "country": "Turkey",
+      "continent": "Asia",
+      "cases": 163942,
+      "deaths": 4540,
+      "population": 80745020
+    },
+    {
+      "country": "Uganda",
+      "continent": "Africa",
+      "cases": 417,
+      "deaths": 0,
+      "population": 42862958
+    },
+    {
+      "country": "Ukraine",
+      "continent": "Europe",
+      "cases": 23672,
+      "deaths": 708,
+      "population": 44831159
+    },
+    {
+      "country": "United Arab Emirates",
+      "continent": "Asia",
+      "cases": 34557,
+      "deaths": 264,
+      "population": 9400145
+    },
+    {
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "cases": 257539,
+      "deaths": 37527,
+      "population": 66022273
+    },
+    {
+      "country": "United States",
+      "continent": "North America",
+      "cases": 1798713,
+      "deaths": 108087,
+      "population": 325719178
+    },
+    {
+      "country": "Uruguay",
+      "continent": "South America",
+      "cases": 823,
+      "deaths": 22,
+      "population": 3456750
+    },
+    {
+      "country": "Vietnam",
+      "continent": "Asia",
+      "cases": 328,
+      "deaths": 0,
+      "population": 95540800
+    },
+    {
+      "country": "Zambia",
+      "continent": "Africa",
+      "cases": 1057,
+      "deaths": 7,
+      "population": 17094130
+    },
+    {
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "cases": 178,
+      "deaths": 4,
+      "population": 16529904
+    }
+  ],
+  "2020-06": [
+    {
+      "country": "Albania",
+      "continent": "Europe",
+      "cases": 2535,
+      "deaths": 62,
+      "population": 2873457
+    },
+    {
+      "country": "Algeria",
+      "continent": "Africa",
+      "cases": 13907,
+      "deaths": 912,
+      "population": 41318142
+    },
+    {
+      "country": "Argentina",
+      "continent": "South America",
+      "cases": 64530,
+      "deaths": 1307,
+      "population": 44271041
+    },
+    {
+      "country": "Armenia",
+      "continent": "Europe",
+      "cases": 25542,
+      "deaths": 443,
+      "population": 2930450
+    },
+    {
+      "country": "Australia",
+      "continent": "Oceania",
+      "cases": 7920,
+      "deaths": 104,
+      "population": 24598933
+    },
+    {
+      "country": "Austria",
+      "continent": "Europe",
+      "cases": 17766,
+      "deaths": 705,
+      "population": 8809212
+    },
+    {
+      "country": "Bahrain",
+      "continent": "Asia",
+      "cases": 26758,
+      "deaths": 87,
+      "population": 1492584
+    },
+    {
+      "country": "Bangladesh",
+      "continent": "Asia",
+      "cases": 145483,
+      "deaths": 1847,
+      "population": 164669751
+    },
+    {
+      "country": "Belarus",
+      "continent": "Europe",
+      "cases": 62118,
+      "deaths": 392,
+      "population": 9507875
+    },
+    {
+      "country": "Belgium",
+      "continent": "Europe",
+      "cases": 61427,
+      "deaths": 9747,
+      "population": 11372068
+    },
+    {
+      "country": "Bhutan",
+      "continent": "Asia",
+      "cases": 77,
+      "deaths": 0,
+      "population": 807610
+    },
+    {
+      "country": "Bolivia",
+      "continent": "South America",
+      "cases": 33219,
+      "deaths": 1123,
+      "population": 11051600
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "continent": "Europe",
+      "cases": 4453,
+      "deaths": 186,
+      "population": 3507017
+    },
+    {
+      "country": "Bulgaria",
+      "continent": "Europe",
+      "cases": 4989,
+      "deaths": 230,
+      "population": 7075991
+    },
+    {
+      "country": "Canada",
+      "continent": "North America",
+      "cases": 106097,
+      "deaths": 8780,
+      "population": 36708083
+    },
+    {
+      "country": "Cape Verde",
+      "continent": "Africa",
+      "cases": 1227,
+      "deaths": 15,
+      "population": 546388
+    },
+    {
+      "country": "Chile",
+      "continent": "South America",
+      "cases": 279393,
+      "deaths": 5688,
+      "population": 18054726
+    },
+    {
+      "country": "Colombia",
+      "continent": "South America",
+      "cases": 97846,
+      "deaths": 3334,
+      "population": 49065615
+    },
+    {
+      "country": "Costa Rica",
+      "continent": "North America",
+      "cases": 3459,
+      "deaths": 16,
+      "population": 4905769
+    },
+    {
+      "country": "Croatia",
+      "continent": "Europe",
+      "cases": 2777,
+      "deaths": 107,
+      "population": 4125700
+    },
+    {
+      "country": "Cuba",
+      "continent": "North America",
+      "cases": 2341,
+      "deaths": 86,
+      "population": 11484636
+    },
+    {
+      "country": "Cyprus",
+      "continent": "Europe",
+      "cases": 998,
+      "deaths": 19,
+      "population": 1179551
+    },
+    {
+      "country": "Denmark",
+      "continent": "Europe",
+      "cases": 12968,
+      "deaths": 605,
+      "population": 5769603
+    },
+    {
+      "country": "Dominican Republic",
+      "continent": "North America",
+      "cases": 32568,
+      "deaths": 747,
+      "population": 10766998
+    },
+    {
+      "country": "Ecuador",
+      "continent": "South America",
+      "cases": 56432,
+      "deaths": 4527,
+      "population": 16624858
+    },
+    {
+      "country": "El Salvador",
+      "continent": "North America",
+      "cases": 6438,
+      "deaths": 174,
+      "population": 6377853
+    },
+    {
+      "country": "Estonia",
+      "continent": "Europe",
+      "cases": 1989,
+      "deaths": 69,
+      "population": 1315480
+    },
+    {
+      "country": "Ethiopia",
+      "continent": "Africa",
+      "cases": 5846,
+      "deaths": 103,
+      "population": 104957438
+    },
+    {
+      "country": "Fiji",
+      "continent": "Oceania",
+      "cases": 18,
+      "deaths": 0,
+      "population": 905502
+    },
+    {
+      "country": "Finland",
+      "continent": "Europe",
+      "cases": 7214,
+      "deaths": 328,
+      "population": 5511303
+    },
+    {
+      "country": "France",
+      "continent": "Europe",
+      "cases": 204244,
+      "deaths": 29846,
+      "population": 67118648
+    },
+    {
+      "country": "Ghana",
+      "continent": "Africa",
+      "cases": 17741,
+      "deaths": 112,
+      "population": 28833629
+    },
+    {
+      "country": "Greece",
+      "continent": "Europe",
+      "cases": 3409,
+      "deaths": 192,
+      "population": 10760421
+    },
+    {
+      "country": "Guatemala",
+      "continent": "North America",
+      "cases": 18096,
+      "deaths": 773,
+      "population": 16913503
+    },
+    {
+      "country": "Hungary",
+      "continent": "Europe",
+      "cases": 4155,
+      "deaths": 585,
+      "population": 9781127
+    },
+    {
+      "country": "Iceland",
+      "continent": "Europe",
+      "cases": 1824,
+      "deaths": 10,
+      "population": 341284
+    },
+    {
+      "country": "India",
+      "continent": "Asia",
+      "cases": 585481,
+      "deaths": 17400,
+      "population": 1339180127
+    },
+    {
+      "country": "Indonesia",
+      "continent": "Asia",
+      "cases": 56385,
+      "deaths": 2876,
+      "population": 263991379
+    },
+    {
+      "country": "Iran",
+      "continent": "Asia",
+      "cases": 227662,
+      "deaths": 10817,
+      "population": 81162788
+    },
+    {
+      "country": "Iraq",
+      "continent": "Asia",
+      "cases": 49109,
+      "deaths": 1943,
+      "population": 38274618
+    },
+    {
+      "country": "Ireland",
+      "continent": "Europe",
+      "cases": 25473,
+      "deaths": 1736,
+      "population": 4813608
+    },
+    {
+      "country": "Israel",
+      "continent": "Asia",
+      "cases": 25438,
+      "deaths": 327,
+      "population": 8712400
+    },
+    {
+      "country": "Italy",
+      "continent": "Europe",
+      "cases": 240578,
+      "deaths": 34767,
+      "population": 60551416
+    },
+    {
+      "country": "Jamaica",
+      "continent": "North America",
+      "cases": 702,
+      "deaths": 10,
+      "population": 2890299
+    },
+    {
+      "country": "Japan",
+      "continent": "Asia",
+      "cases": 18615,
+      "deaths": 972,
+      "population": 126785797
+    },
+    {
+      "country": "Jordan",
+      "continent": "Asia",
+      "cases": 1132,
+      "deaths": 9,
+      "population": 9702353
+    },
+    {
+      "country": "Kazakhstan",
+      "continent": "Asia",
+      "cases": 22308,
+      "deaths": 188,
+      "population": 18037646
+    },
+    {
+      "country": "Kenya",
+      "continent": "Africa",
+      "cases": 6366,
+      "deaths": 148,
+      "population": 49699862
+    },
+    {
+      "country": "Kuwait",
+      "continent": "Asia",
+      "cases": 46195,
+      "deaths": 354,
+      "population": 4136528
+    },
+    {
+      "country": "Latvia",
+      "continent": "Europe",
+      "cases": 1118,
+      "deaths": 30,
+      "population": 1940740
+    },
+    {
+      "country": "Libya",
+      "continent": "Africa",
+      "cases": 824,
+      "deaths": 24,
+      "population": 6374616
+    },
+    {
+      "country": "Lithuania",
+      "continent": "Europe",
+      "cases": 1812,
+      "deaths": 61,
+      "population": 2827721
+    },
+    {
+      "country": "Luxembourg",
+      "continent": "Europe",
+      "cases": 4299,
+      "deaths": 110,
+      "population": 599449
+    },
+    {
+      "country": "Madagascar",
+      "continent": "Africa",
+      "cases": 2214,
+      "deaths": 20,
+      "population": 25570895
+    },
+    {
+      "country": "Malawi",
+      "continent": "Africa",
+      "cases": 1224,
+      "deaths": 14,
+      "population": 18622104
+    },
+    {
+      "country": "Malaysia",
+      "continent": "Asia",
+      "cases": 8639,
+      "deaths": 121,
+      "population": 31624264
+    },
+    {
+      "country": "Malta",
+      "continent": "Europe",
+      "cases": 670,
+      "deaths": 9,
+      "population": 465292
+    },
+    {
+      "country": "Mauritania",
+      "continent": "Africa",
+      "cases": 4363,
+      "deaths": 129,
+      "population": 4420184
+    },
+    {
+      "country": "Mexico",
+      "continent": "North America",
+      "cases": 226089,
+      "deaths": 27769,
+      "population": 129163276
+    },
+    {
+      "country": "Mongolia",
+      "continent": "Asia",
+      "cases": 220,
+      "deaths": 0,
+      "population": 3075647
+    },
+    {
+      "country": "Morocco",
+      "continent": "Africa",
+      "cases": 12533,
+      "deaths": 228,
+      "population": 35739580
+    },
+    {
+      "country": "Mozambique",
+      "continent": "Africa",
+      "cases": 889,
+      "deaths": 6,
+      "population": 29668834
+    },
+    {
+      "country": "Myanmar",
+      "continent": "Asia",
+      "cases": 299,
+      "deaths": 6,
+      "population": 53370609
+    },
+    {
+      "country": "Namibia",
+      "continent": "Africa",
+      "cases": 205,
+      "deaths": 0,
+      "population": 2533794
+    },
+    {
+      "country": "Nepal",
+      "continent": "Asia",
+      "cases": 13564,
+      "deaths": 29,
+      "population": 29304998
+    },
+    {
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "cases": 1528,
+      "deaths": 22,
+      "population": 4793900
+    },
+    {
+      "country": "Nigeria",
+      "continent": "Africa",
+      "cases": 25694,
+      "deaths": 590,
+      "population": 190886311
+    },
+    {
+      "country": "Norway",
+      "continent": "Europe",
+      "cases": 8879,
+      "deaths": 250,
+      "population": 5282223
+    },
+    {
+      "country": "Oman",
+      "continent": "Asia",
+      "cases": 40070,
+      "deaths": 176,
+      "population": 4636262
+    },
+    {
+      "country": "Pakistan",
+      "continent": "Asia",
+      "cases": 213470,
+      "deaths": 4395,
+      "population": 197015955
+    },
+    {
+      "country": "Panama",
+      "continent": "North America",
+      "cases": 33550,
+      "deaths": 631,
+      "population": 4098587
+    },
+    {
+      "country": "Paraguay",
+      "continent": "South America",
+      "cases": 2221,
+      "deaths": 17,
+      "population": 6811297
+    },
+    {
+      "country": "Peru",
+      "continent": "South America",
+      "cases": 285213,
+      "deaths": 9677,
+      "population": 32165485
+    },
+    {
+      "country": "Philippines",
+      "continent": "Asia",
+      "cases": 37514,
+      "deaths": 1266,
+      "population": 104918090
+    },
+    {
+      "country": "Poland",
+      "continent": "Europe",
+      "cases": 34393,
+      "deaths": 1463,
+      "population": 37975841
+    },
+    {
+      "country": "Portugal",
+      "continent": "Europe",
+      "cases": 42141,
+      "deaths": 1576,
+      "population": 10293718
+    },
+    {
+      "country": "Qatar",
+      "continent": "Asia",
+      "cases": 96088,
+      "deaths": 113,
+      "population": 2639211
+    },
+    {
+      "country": "Romania",
+      "continent": "Europe",
+      "cases": 26970,
+      "deaths": 1651,
+      "population": 19586539
+    },
+    {
+      "country": "Russia",
+      "continent": "Asia",
+      "cases": 646929,
+      "deaths": 9306,
+      "population": 144495044
+    },
+    {
+      "country": "Rwanda",
+      "continent": "Africa",
+      "cases": 1025,
+      "deaths": 2,
+      "population": 12208407
+    },
+    {
+      "country": "Saudi Arabia",
+      "continent": "Asia",
+      "cases": 190823,
+      "deaths": 1649,
+      "population": 32938213
+    },
+    {
+      "country": "Senegal",
+      "continent": "Africa",
+      "cases": 6793,
+      "deaths": 112,
+      "population": 15850567
+    },
+    {
+      "country": "Serbia",
+      "continent": "Europe",
+      "cases": 14564,
+      "deaths": 277,
+      "population": 7022268
+    },
+    {
+      "country": "Slovakia",
+      "continent": "Europe",
+      "cases": 1667,
+      "deaths": 28,
+      "population": 5439892
+    },
+    {
+      "country": "Slovenia",
+      "continent": "Europe",
+      "cases": 1600,
+      "deaths": 111,
+      "population": 2066748
+    },
+    {
+      "country": "South Africa",
+      "continent": "Africa",
+      "cases": 151209,
+      "deaths": 2657,
+      "population": 56717156
+    },
+    {
+      "country": "South Korea",
+      "continent": "Asia",
+      "cases": 12850,
+      "deaths": 282,
+      "population": 51466201
+    },
+    {
+      "country": "Sri Lanka",
+      "continent": "Asia",
+      "cases": 2047,
+      "deaths": 11,
+      "population": 21444000
+    },
+    {
+      "country": "Sweden",
+      "continent": "Europe",
+      "cases": 67924,
+      "deaths": 5333,
+      "population": 10067744
+    },
+    {
+      "country": "Switzerland",
+      "continent": "Europe",
+      "cases": 31714,
+      "deaths": 1963,
+      "population": 8466017
+    },
+    {
+      "country": "Thailand",
+      "continent": "Asia",
+      "cases": 3171,
+      "deaths": 58,
+      "population": 69037513
+    },
+    {
+      "country": "Togo",
+      "continent": "Africa",
+      "cases": 650,
+      "deaths": 14,
+      "population": 7797694
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "continent": "North America",
+      "cases": 130,
+      "deaths": 8,
+      "population": 1369125
+    },
+    {
+      "country": "Tunisia",
+      "continent": "Africa",
+      "cases": 1174,
+      "deaths": 50,
+      "population": 11532127
+    },
+    {
+      "country": "Turkey",
+      "continent": "Asia",
+      "cases": 199906,
+      "deaths": 5131,
+      "population": 80745020
+    },
+    {
+      "country": "Uganda",
+      "continent": "Africa",
+      "cases": 889,
+      "deaths": 0,
+      "population": 42862958
+    },
+    {
+      "country": "Ukraine",
+      "continent": "Europe",
+      "cases": 45254,
+      "deaths": 1173,
+      "population": 44831159
+    },
+    {
+      "country": "United Arab Emirates",
+      "continent": "Asia",
+      "cases": 48667,
+      "deaths": 315,
+      "population": 9400145
+    },
+    {
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "cases": 285216,
+      "deaths": 40479,
+      "population": 66022273
+    },
+    {
+      "country": "United States",
+      "continent": "North America",
+      "cases": 2642081,
+      "deaths": 127949,
+      "population": 325719178
+    },
+    {
+      "country": "Uruguay",
+      "continent": "South America",
+      "cases": 936,
+      "deaths": 27,
+      "population": 3456750
+    },
+    {
+      "country": "Vietnam",
+      "continent": "Asia",
+      "cases": 355,
+      "deaths": 0,
+      "population": 95540800
+    },
+    {
+      "country": "Zambia",
+      "continent": "Africa",
+      "cases": 1594,
+      "deaths": 24,
+      "population": 17094130
+    },
+    {
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "cases": 591,
+      "deaths": 7,
+      "population": 16529904
+    }
+  ],
+  "2020-07": [
+    {
+      "country": "Albania",
+      "continent": "Europe",
+      "cases": 5276,
+      "deaths": 157,
+      "population": 2873457
+    },
+    {
+      "country": "Algeria",
+      "continent": "Africa",
+      "cases": 30394,
+      "deaths": 1210,
+      "population": 41318142
+    },
+    {
+      "country": "Argentina",
+      "continent": "South America",
+      "cases": 191302,
+      "deaths": 3543,
+      "population": 44271041
+    },
+    {
+      "country": "Armenia",
+      "continent": "Europe",
+      "cases": 38550,
+      "deaths": 738,
+      "population": 2930450
+    },
+    {
+      "country": "Australia",
+      "continent": "Oceania",
+      "cases": 17280,
+      "deaths": 201,
+      "population": 24598933
+    },
+    {
+      "country": "Austria",
+      "continent": "Europe",
+      "cases": 21130,
+      "deaths": 718,
+      "population": 8809212
+    },
+    {
+      "country": "Bahrain",
+      "continent": "Asia",
+      "cases": 40982,
+      "deaths": 147,
+      "population": 1492584
+    },
+    {
+      "country": "Bangladesh",
+      "continent": "Asia",
+      "cases": 237661,
+      "deaths": 3111,
+      "population": 164669751
+    },
+    {
+      "country": "Belarus",
+      "continent": "Europe",
+      "cases": 67808,
+      "deaths": 559,
+      "population": 9507875
+    },
+    {
+      "country": "Belgium",
+      "continent": "Europe",
+      "cases": 68751,
+      "deaths": 9841,
+      "population": 11372068
+    },
+    {
+      "country": "Bhutan",
+      "continent": "Asia",
+      "cases": 101,
+      "deaths": 0,
+      "population": 807610
+    },
+    {
+      "country": "Bolivia",
+      "continent": "South America",
+      "cases": 76789,
+      "deaths": 2977,
+      "population": 11051600
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "continent": "Europe",
+      "cases": 11876,
+      "deaths": 339,
+      "population": 3507017
+    },
+    {
+      "country": "Bulgaria",
+      "continent": "Europe",
+      "cases": 11690,
+      "deaths": 383,
+      "population": 7075991
+    },
+    {
+      "country": "Canada",
+      "continent": "North America",
+      "cases": 118281,
+      "deaths": 9025,
+      "population": 36708083
+    },
+    {
+      "country": "Cape Verde",
+      "continent": "Africa",
+      "cases": 2451,
+      "deaths": 23,
+      "population": 546388
+    },
+    {
+      "country": "Chile",
+      "continent": "South America",
+      "cases": 355667,
+      "deaths": 9457,
+      "population": 18054726
+    },
+    {
+      "country": "Colombia",
+      "continent": "South America",
+      "cases": 295508,
+      "deaths": 10105,
+      "population": 49065615
+    },
+    {
+      "country": "Costa Rica",
+      "continent": "North America",
+      "cases": 17820,
+      "deaths": 150,
+      "population": 4905769
+    },
+    {
+      "country": "Croatia",
+      "continent": "Europe",
+      "cases": 5139,
+      "deaths": 145,
+      "population": 4125700
+    },
+    {
+      "country": "Cuba",
+      "continent": "North America",
+      "cases": 2608,
+      "deaths": 87,
+      "population": 11484636
+    },
+    {
+      "country": "Cyprus",
+      "continent": "Europe",
+      "cases": 1114,
+      "deaths": 19,
+      "population": 1179551
+    },
+    {
+      "country": "Denmark",
+      "continent": "Europe",
+      "cases": 14028,
+      "deaths": 615,
+      "population": 5769603
+    },
+    {
+      "country": "Dominican Republic",
+      "continent": "North America",
+      "cases": 69649,
+      "deaths": 1160,
+      "population": 10766998
+    },
+    {
+      "country": "Ecuador",
+      "continent": "South America",
+      "cases": 85355,
+      "deaths": 5702,
+      "population": 16624858
+    },
+    {
+      "country": "El Salvador",
+      "continent": "North America",
+      "cases": 16632,
+      "deaths": 448,
+      "population": 6377853
+    },
+    {
+      "country": "Estonia",
+      "continent": "Europe",
+      "cases": 2064,
+      "deaths": 69,
+      "population": 1315480
+    },
+    {
+      "country": "Ethiopia",
+      "continent": "Africa",
+      "cases": 17530,
+      "deaths": 274,
+      "population": 104957438
+    },
+    {
+      "country": "Fiji",
+      "continent": "Oceania",
+      "cases": 27,
+      "deaths": 1,
+      "population": 905502
+    },
+    {
+      "country": "Finland",
+      "continent": "Europe",
+      "cases": 7432,
+      "deaths": 329,
+      "population": 5511303
+    },
+    {
+      "country": "France",
+      "continent": "Europe",
+      "cases": 227239,
+      "deaths": 30268,
+      "population": 67118648
+    },
+    {
+      "country": "Ghana",
+      "continent": "Africa",
+      "cases": 35501,
+      "deaths": 182,
+      "population": 28833629
+    },
+    {
+      "country": "Greece",
+      "continent": "Europe",
+      "cases": 4477,
+      "deaths": 206,
+      "population": 10760421
+    },
+    {
+      "country": "Guatemala",
+      "continent": "North America",
+      "cases": 49789,
+      "deaths": 1924,
+      "population": 16913503
+    },
+    {
+      "country": "Hungary",
+      "continent": "Europe",
+      "cases": 4505,
+      "deaths": 596,
+      "population": 9781127
+    },
+    {
+      "country": "Iceland",
+      "continent": "Europe",
+      "cases": 1885,
+      "deaths": 10,
+      "population": 341284
+    },
+    {
+      "country": "India",
+      "continent": "Asia",
+      "cases": 1695988,
+      "deaths": 36511,
+      "population": 1339180127
+    },
+    {
+      "country": "Indonesia",
+      "continent": "Asia",
+      "cases": 108376,
+      "deaths": 5131,
+      "population": 263991379
+    },
+    {
+      "country": "Iran",
+      "continent": "Asia",
+      "cases": 304204,
+      "deaths": 16766,
+      "population": 81162788
+    },
+    {
+      "country": "Iraq",
+      "continent": "Asia",
+      "cases": 124609,
+      "deaths": 4741,
+      "population": 38274618
+    },
+    {
+      "country": "Ireland",
+      "continent": "Europe",
+      "cases": 26065,
+      "deaths": 1763,
+      "population": 4813608
+    },
+    {
+      "country": "Israel",
+      "continent": "Asia",
+      "cases": 71734,
+      "deaths": 564,
+      "population": 8712400
+    },
+    {
+      "country": "Italy",
+      "continent": "Europe",
+      "cases": 247537,
+      "deaths": 35141,
+      "population": 60551416
+    },
+    {
+      "country": "Jamaica",
+      "continent": "North America",
+      "cases": 878,
+      "deaths": 10,
+      "population": 2890299
+    },
+    {
+      "country": "Japan",
+      "continent": "Asia",
+      "cases": 36234,
+      "deaths": 1008,
+      "population": 126785797
+    },
+    {
+      "country": "Jordan",
+      "continent": "Asia",
+      "cases": 1193,
+      "deaths": 11,
+      "population": 9702353
+    },
+    {
+      "country": "Kazakhstan",
+      "continent": "Asia",
+      "cases": 90367,
+      "deaths": 793,
+      "population": 18037646
+    },
+    {
+      "country": "Kenya",
+      "continent": "Africa",
+      "cases": 20636,
+      "deaths": 341,
+      "population": 49699862
+    },
+    {
+      "country": "Kuwait",
+      "continent": "Asia",
+      "cases": 66957,
+      "deaths": 447,
+      "population": 4136528
+    },
+    {
+      "country": "Latvia",
+      "continent": "Europe",
+      "cases": 1231,
+      "deaths": 32,
+      "population": 1940740
+    },
+    {
+      "country": "Libya",
+      "continent": "Africa",
+      "cases": 3621,
+      "deaths": 74,
+      "population": 6374616
+    },
+    {
+      "country": "Lithuania",
+      "continent": "Europe",
+      "cases": 2069,
+      "deaths": 63,
+      "population": 2827721
+    },
+    {
+      "country": "Luxembourg",
+      "continent": "Europe",
+      "cases": 6695,
+      "deaths": 114,
+      "population": 599449
+    },
+    {
+      "country": "Madagascar",
+      "continent": "Africa",
+      "cases": 10868,
+      "deaths": 106,
+      "population": 25570895
+    },
+    {
+      "country": "Malawi",
+      "continent": "Africa",
+      "cases": 4078,
+      "deaths": 114,
+      "population": 18622104
+    },
+    {
+      "country": "Malaysia",
+      "continent": "Asia",
+      "cases": 8976,
+      "deaths": 125,
+      "population": 31624264
+    },
+    {
+      "country": "Malta",
+      "continent": "Europe",
+      "cases": 824,
+      "deaths": 9,
+      "population": 465292
+    },
+    {
+      "country": "Mauritania",
+      "continent": "Africa",
+      "cases": 6310,
+      "deaths": 157,
+      "population": 4420184
+    },
+    {
+      "country": "Mexico",
+      "continent": "North America",
+      "cases": 424637,
+      "deaths": 46688,
+      "population": 129163276
+    },
+    {
+      "country": "Mongolia",
+      "continent": "Asia",
+      "cases": 291,
+      "deaths": 0,
+      "population": 3075647
+    },
+    {
+      "country": "Morocco",
+      "continent": "Africa",
+      "cases": 24322,
+      "deaths": 353,
+      "population": 35739580
+    },
+    {
+      "country": "Mozambique",
+      "continent": "Africa",
+      "cases": 1864,
+      "deaths": 11,
+      "population": 29668834
+    },
+    {
+      "country": "Myanmar",
+      "continent": "Asia",
+      "cases": 353,
+      "deaths": 6,
+      "population": 53370609
+    },
+    {
+      "country": "Namibia",
+      "continent": "Africa",
+      "cases": 2129,
+      "deaths": 10,
+      "population": 2533794
+    },
+    {
+      "country": "Nepal",
+      "continent": "Asia",
+      "cases": 19771,
+      "deaths": 56,
+      "population": 29304998
+    },
+    {
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "cases": 1562,
+      "deaths": 22,
+      "population": 4793900
+    },
+    {
+      "country": "Nigeria",
+      "continent": "Africa",
+      "cases": 43151,
+      "deaths": 879,
+      "population": 190886311
+    },
+    {
+      "country": "Norway",
+      "continent": "Europe",
+      "cases": 9240,
+      "deaths": 255,
+      "population": 5282223
+    },
+    {
+      "country": "Oman",
+      "continent": "Asia",
+      "cases": 79159,
+      "deaths": 421,
+      "population": 4636262
+    },
+    {
+      "country": "Pakistan",
+      "continent": "Asia",
+      "cases": 278305,
+      "deaths": 5951,
+      "population": 197015955
+    },
+    {
+      "country": "Panama",
+      "continent": "North America",
+      "cases": 65256,
+      "deaths": 1421,
+      "population": 4098587
+    },
+    {
+      "country": "Paraguay",
+      "continent": "South America",
+      "cases": 5338,
+      "deaths": 49,
+      "population": 6811297
+    },
+    {
+      "country": "Peru",
+      "continent": "South America",
+      "cases": 407492,
+      "deaths": 19021,
+      "population": 32165485
+    },
+    {
+      "country": "Philippines",
+      "continent": "Asia",
+      "cases": 93354,
+      "deaths": 2023,
+      "population": 104918090
+    },
+    {
+      "country": "Poland",
+      "continent": "Europe",
+      "cases": 45688,
+      "deaths": 1716,
+      "population": 37975841
+    },
+    {
+      "country": "Portugal",
+      "continent": "Europe",
+      "cases": 51072,
+      "deaths": 1735,
+      "population": 10293718
+    },
+    {
+      "country": "Qatar",
+      "continent": "Asia",
+      "cases": 110695,
+      "deaths": 174,
+      "population": 2639211
+    },
+    {
+      "country": "Romania",
+      "continent": "Europe",
+      "cases": 50886,
+      "deaths": 2343,
+      "population": 19586539
+    },
+    {
+      "country": "Russia",
+      "continent": "Asia",
+      "cases": 838461,
+      "deaths": 13939,
+      "population": 144495044
+    },
+    {
+      "country": "Rwanda",
+      "continent": "Africa",
+      "cases": 2022,
+      "deaths": 5,
+      "population": 12208407
+    },
+    {
+      "country": "Saudi Arabia",
+      "continent": "Asia",
+      "cases": 275905,
+      "deaths": 2866,
+      "population": 32938213
+    },
+    {
+      "country": "Senegal",
+      "continent": "Africa",
+      "cases": 10232,
+      "deaths": 205,
+      "population": 15850567
+    },
+    {
+      "country": "Serbia",
+      "continent": "Europe",
+      "cases": 25552,
+      "deaths": 573,
+      "population": 7022268
+    },
+    {
+      "country": "Slovakia",
+      "continent": "Europe",
+      "cases": 2292,
+      "deaths": 29,
+      "population": 5439892
+    },
+    {
+      "country": "Slovenia",
+      "continent": "Europe",
+      "cases": 2156,
+      "deaths": 119,
+      "population": 2066748
+    },
+    {
+      "country": "South Africa",
+      "continent": "Africa",
+      "cases": 493183,
+      "deaths": 8005,
+      "population": 56717156
+    },
+    {
+      "country": "South Korea",
+      "continent": "Asia",
+      "cases": 14336,
+      "deaths": 301,
+      "population": 51466201
+    },
+    {
+      "country": "Sri Lanka",
+      "continent": "Asia",
+      "cases": 2815,
+      "deaths": 11,
+      "population": 21444000
+    },
+    {
+      "country": "Sweden",
+      "continent": "Europe",
+      "cases": 77076,
+      "deaths": 5743,
+      "population": 10067744
+    },
+    {
+      "country": "Switzerland",
+      "continent": "Europe",
+      "cases": 35232,
+      "deaths": 1981,
+      "population": 8466017
+    },
+    {
+      "country": "Thailand",
+      "continent": "Asia",
+      "cases": 3310,
+      "deaths": 58,
+      "population": 69037513
+    },
+    {
+      "country": "Togo",
+      "continent": "Africa",
+      "cases": 941,
+      "deaths": 19,
+      "population": 7797694
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "continent": "North America",
+      "cases": 169,
+      "deaths": 8,
+      "population": 1369125
+    },
+    {
+      "country": "Tunisia",
+      "continent": "Africa",
+      "cases": 1535,
+      "deaths": 50,
+      "population": 11532127
+    },
+    {
+      "country": "Turkey",
+      "continent": "Asia",
+      "cases": 230873,
+      "deaths": 5691,
+      "population": 80745020
+    },
+    {
+      "country": "Uganda",
+      "continent": "Africa",
+      "cases": 1154,
+      "deaths": 3,
+      "population": 42862958
+    },
+    {
+      "country": "Ukraine",
+      "continent": "Europe",
+      "cases": 71404,
+      "deaths": 1717,
+      "population": 44831159
+    },
+    {
+      "country": "United Arab Emirates",
+      "continent": "Asia",
+      "cases": 60506,
+      "deaths": 351,
+      "population": 9400145
+    },
+    {
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "cases": 304793,
+      "deaths": 41274,
+      "population": 66022273
+    },
+    {
+      "country": "United States",
+      "continent": "North America",
+      "cases": 4566931,
+      "deaths": 154551,
+      "population": 325719178
+    },
+    {
+      "country": "Uruguay",
+      "continent": "South America",
+      "cases": 1264,
+      "deaths": 35,
+      "population": 3456750
+    },
+    {
+      "country": "Vietnam",
+      "continent": "Asia",
+      "cases": 558,
+      "deaths": 3,
+      "population": 95540800
+    },
+    {
+      "country": "Zambia",
+      "continent": "Africa",
+      "cases": 5963,
+      "deaths": 151,
+      "population": 17094130
+    },
+    {
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "cases": 3169,
+      "deaths": 67,
+      "population": 16529904
+    }
+  ],
+  "2020-08": [
+    {
+      "country": "Albania",
+      "continent": "Europe",
+      "cases": 9513,
+      "deaths": 284,
+      "population": 2873457
+    },
+    {
+      "country": "Algeria",
+      "continent": "Africa",
+      "cases": 44494,
+      "deaths": 1510,
+      "population": 41318142
+    },
+    {
+      "country": "Argentina",
+      "continent": "South America",
+      "cases": 417735,
+      "deaths": 8660,
+      "population": 44271041
+    },
+    {
+      "country": "Armenia",
+      "continent": "Europe",
+      "cases": 43781,
+      "deaths": 879,
+      "population": 2930450
+    },
+    {
+      "country": "Australia",
+      "continent": "Oceania",
+      "cases": 25819,
+      "deaths": 657,
+      "population": 24598933
+    },
+    {
+      "country": "Austria",
+      "continent": "Europe",
+      "cases": 27438,
+      "deaths": 733,
+      "population": 8809212
+    },
+    {
+      "country": "Bahrain",
+      "continent": "Asia",
+      "cases": 51972,
+      "deaths": 190,
+      "population": 1492584
+    },
+    {
+      "country": "Bangladesh",
+      "continent": "Asia",
+      "cases": 312996,
+      "deaths": 4281,
+      "population": 164669751
+    },
+    {
+      "country": "Belarus",
+      "continent": "Europe",
+      "cases": 71843,
+      "deaths": 681,
+      "population": 9507875
+    },
+    {
+      "country": "Belgium",
+      "continent": "Europe",
+      "cases": 85236,
+      "deaths": 9895,
+      "population": 11372068
+    },
+    {
+      "country": "Bhutan",
+      "continent": "Asia",
+      "cases": 225,
+      "deaths": 0,
+      "population": 807610
+    },
+    {
+      "country": "Bolivia",
+      "continent": "South America",
+      "cases": 116598,
+      "deaths": 5027,
+      "population": 11051600
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "continent": "Europe",
+      "cases": 19964,
+      "deaths": 609,
+      "population": 3507017
+    },
+    {
+      "country": "Bulgaria",
+      "continent": "Europe",
+      "cases": 16266,
+      "deaths": 629,
+      "population": 7075991
+    },
+    {
+      "country": "Canada",
+      "continent": "North America",
+      "cases": 130918,
+      "deaths": 9193,
+      "population": 36708083
+    },
+    {
+      "country": "Cape Verde",
+      "continent": "Africa",
+      "cases": 3884,
+      "deaths": 40,
+      "population": 546388
+    },
+    {
+      "country": "Chile",
+      "continent": "South America",
+      "cases": 411726,
+      "deaths": 11289,
+      "population": 18054726
+    },
+    {
+      "country": "Colombia",
+      "continent": "South America",
+      "cases": 615094,
+      "deaths": 19662,
+      "population": 49065615
+    },
+    {
+      "country": "Costa Rica",
+      "continent": "North America",
+      "cases": 41287,
+      "deaths": 436,
+      "population": 4905769
+    },
+    {
+      "country": "Croatia",
+      "continent": "Europe",
+      "cases": 10269,
+      "deaths": 186,
+      "population": 4125700
+    },
+    {
+      "country": "Cuba",
+      "continent": "North America",
+      "cases": 4032,
+      "deaths": 94,
+      "population": 11484636
+    },
+    {
+      "country": "Cyprus",
+      "continent": "Europe",
+      "cases": 1488,
+      "deaths": 20,
+      "population": 1179551
+    },
+    {
+      "country": "Denmark",
+      "continent": "Europe",
+      "cases": 17410,
+      "deaths": 624,
+      "population": 5769603
+    },
+    {
+      "country": "Dominican Republic",
+      "continent": "North America",
+      "cases": 94715,
+      "deaths": 1710,
+      "population": 10766998
+    },
+    {
+      "country": "Ecuador",
+      "continent": "South America",
+      "cases": 113767,
+      "deaths": 6556,
+      "population": 16624858
+    },
+    {
+      "country": "El Salvador",
+      "continent": "North America",
+      "cases": 25729,
+      "deaths": 717,
+      "population": 6377853
+    },
+    {
+      "country": "Estonia",
+      "continent": "Europe",
+      "cases": 2375,
+      "deaths": 64,
+      "population": 1315480
+    },
+    {
+      "country": "Ethiopia",
+      "continent": "Africa",
+      "cases": 52131,
+      "deaths": 809,
+      "population": 104957438
+    },
+    {
+      "country": "Fiji",
+      "continent": "Oceania",
+      "cases": 28,
+      "deaths": 2,
+      "population": 905502
+    },
+    {
+      "country": "Finland",
+      "continent": "Europe",
+      "cases": 8086,
+      "deaths": 336,
+      "population": 5511303
+    },
+    {
+      "country": "France",
+      "continent": "Europe",
+      "cases": 321160,
+      "deaths": 30646,
+      "population": 67118648
+    },
+    {
+      "country": "Ghana",
+      "continent": "Africa",
+      "cases": 44298,
+      "deaths": 276,
+      "population": 28833629
+    },
+    {
+      "country": "Greece",
+      "continent": "Europe",
+      "cases": 10317,
+      "deaths": 266,
+      "population": 10760421
+    },
+    {
+      "country": "Guatemala",
+      "continent": "North America",
+      "cases": 74074,
+      "deaths": 2760,
+      "population": 16913503
+    },
+    {
+      "country": "Hungary",
+      "continent": "Europe",
+      "cases": 6139,
+      "deaths": 615,
+      "population": 9781127
+    },
+    {
+      "country": "Iceland",
+      "continent": "Europe",
+      "cases": 2107,
+      "deaths": 10,
+      "population": 341284
+    },
+    {
+      "country": "India",
+      "continent": "Asia",
+      "cases": 3691166,
+      "deaths": 65288,
+      "population": 1339180127
+    },
+    {
+      "country": "Indonesia",
+      "continent": "Asia",
+      "cases": 174796,
+      "deaths": 7417,
+      "population": 263991379
+    },
+    {
+      "country": "Iran",
+      "continent": "Asia",
+      "cases": 375212,
+      "deaths": 21571,
+      "population": 81162788
+    },
+    {
+      "country": "Iraq",
+      "continent": "Asia",
+      "cases": 234934,
+      "deaths": 7042,
+      "population": 38274618
+    },
+    {
+      "country": "Ireland",
+      "continent": "Europe",
+      "cases": 28811,
+      "deaths": 1777,
+      "population": 4813608
+    },
+    {
+      "country": "Israel",
+      "continent": "Asia",
+      "cases": 116906,
+      "deaths": 953,
+      "population": 8712400
+    },
+    {
+      "country": "Italy",
+      "continent": "Europe",
+      "cases": 269214,
+      "deaths": 35483,
+      "population": 60551416
+    },
+    {
+      "country": "Jamaica",
+      "continent": "North America",
+      "cases": 2459,
+      "deaths": 21,
+      "population": 2890299
+    },
+    {
+      "country": "Japan",
+      "continent": "Asia",
+      "cases": 68396,
+      "deaths": 1298,
+      "population": 126785797
+    },
+    {
+      "country": "Jordan",
+      "continent": "Asia",
+      "cases": 2034,
+      "deaths": 15,
+      "population": 9702353
+    },
+    {
+      "country": "Kazakhstan",
+      "continent": "Asia",
+      "cases": 130673,
+      "deaths": 1781,
+      "population": 18037646
+    },
+    {
+      "country": "Kenya",
+      "continent": "Africa",
+      "cases": 34201,
+      "deaths": 577,
+      "population": 49699862
+    },
+    {
+      "country": "Kuwait",
+      "continent": "Asia",
+      "cases": 85109,
+      "deaths": 531,
+      "population": 4136528
+    },
+    {
+      "country": "Latvia",
+      "continent": "Europe",
+      "cases": 1396,
+      "deaths": 34,
+      "population": 1940740
+    },
+    {
+      "country": "Libya",
+      "continent": "Africa",
+      "cases": 13966,
+      "deaths": 237,
+      "population": 6374616
+    },
+    {
+      "country": "Lithuania",
+      "continent": "Europe",
+      "cases": 2900,
+      "deaths": 69,
+      "population": 2827721
+    },
+    {
+      "country": "Luxembourg",
+      "continent": "Europe",
+      "cases": 6625,
+      "deaths": 124,
+      "population": 599449
+    },
+    {
+      "country": "Madagascar",
+      "continent": "Africa",
+      "cases": 14863,
+      "deaths": 192,
+      "population": 25570895
+    },
+    {
+      "country": "Malawi",
+      "continent": "Africa",
+      "cases": 5566,
+      "deaths": 175,
+      "population": 18622104
+    },
+    {
+      "country": "Malaysia",
+      "continent": "Asia",
+      "cases": 9340,
+      "deaths": 127,
+      "population": 31624264
+    },
+    {
+      "country": "Malta",
+      "continent": "Europe",
+      "cases": 1883,
+      "deaths": 12,
+      "population": 465292
+    },
+    {
+      "country": "Mauritania",
+      "continent": "Africa",
+      "cases": 7048,
+      "deaths": 159,
+      "population": 4420184
+    },
+    {
+      "country": "Mexico",
+      "continent": "North America",
+      "cases": 599560,
+      "deaths": 64414,
+      "population": 129163276
+    },
+    {
+      "country": "Mongolia",
+      "continent": "Asia",
+      "cases": 304,
+      "deaths": 0,
+      "population": 3075647
+    },
+    {
+      "country": "Morocco",
+      "continent": "Africa",
+      "cases": 62590,
+      "deaths": 1141,
+      "population": 35739580
+    },
+    {
+      "country": "Mozambique",
+      "continent": "Africa",
+      "cases": 3916,
+      "deaths": 23,
+      "population": 29668834
+    },
+    {
+      "country": "Myanmar",
+      "continent": "Asia",
+      "cases": 882,
+      "deaths": 6,
+      "population": 53370609
+    },
+    {
+      "country": "Namibia",
+      "continent": "Africa",
+      "cases": 7550,
+      "deaths": 75,
+      "population": 2533794
+    },
+    {
+      "country": "Nepal",
+      "continent": "Asia",
+      "cases": 39460,
+      "deaths": 228,
+      "population": 29304998
+    },
+    {
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "cases": 1752,
+      "deaths": 22,
+      "population": 4793900
+    },
+    {
+      "country": "Nigeria",
+      "continent": "Africa",
+      "cases": 54008,
+      "deaths": 1013,
+      "population": 190886311
+    },
+    {
+      "country": "Norway",
+      "continent": "Europe",
+      "cases": 10782,
+      "deaths": 264,
+      "population": 5282223
+    },
+    {
+      "country": "Oman",
+      "continent": "Asia",
+      "cases": 85722,
+      "deaths": 685,
+      "population": 4636262
+    },
+    {
+      "country": "Pakistan",
+      "continent": "Asia",
+      "cases": 295849,
+      "deaths": 6294,
+      "population": 197015955
+    },
+    {
+      "country": "Panama",
+      "continent": "North America",
+      "cases": 92982,
+      "deaths": 2002,
+      "population": 4098587
+    },
+    {
+      "country": "Paraguay",
+      "continent": "South America",
+      "cases": 17662,
+      "deaths": 326,
+      "population": 6811297
+    },
+    {
+      "country": "Peru",
+      "continent": "South America",
+      "cases": 647166,
+      "deaths": 28788,
+      "population": 32165485
+    },
+    {
+      "country": "Philippines",
+      "continent": "Asia",
+      "cases": 220819,
+      "deaths": 3558,
+      "population": 104918090
+    },
+    {
+      "country": "Poland",
+      "continent": "Europe",
+      "cases": 67372,
+      "deaths": 2039,
+      "population": 37975841
+    },
+    {
+      "country": "Portugal",
+      "continent": "Europe",
+      "cases": 58012,
+      "deaths": 1822,
+      "population": 10293718
+    },
+    {
+      "country": "Qatar",
+      "continent": "Asia",
+      "cases": 118778,
+      "deaths": 197,
+      "population": 2639211
+    },
+    {
+      "country": "Romania",
+      "continent": "Europe",
+      "cases": 87540,
+      "deaths": 3621,
+      "population": 19586539
+    },
+    {
+      "country": "Russia",
+      "continent": "Asia",
+      "cases": 992402,
+      "deaths": 17128,
+      "population": 144495044
+    },
+    {
+      "country": "Rwanda",
+      "continent": "Africa",
+      "cases": 4063,
+      "deaths": 16,
+      "population": 12208407
+    },
+    {
+      "country": "Saudi Arabia",
+      "continent": "Asia",
+      "cases": 315772,
+      "deaths": 3897,
+      "population": 32938213
+    },
+    {
+      "country": "Senegal",
+      "continent": "Africa",
+      "cases": 13611,
+      "deaths": 284,
+      "population": 15850567
+    },
+    {
+      "country": "Serbia",
+      "continent": "Europe",
+      "cases": 31406,
+      "deaths": 713,
+      "population": 7022268
+    },
+    {
+      "country": "Slovakia",
+      "continent": "Europe",
+      "cases": 3917,
+      "deaths": 33,
+      "population": 5439892
+    },
+    {
+      "country": "Slovenia",
+      "continent": "Europe",
+      "cases": 2883,
+      "deaths": 133,
+      "population": 2066748
+    },
+    {
+      "country": "South Africa",
+      "continent": "Africa",
+      "cases": 627041,
+      "deaths": 14149,
+      "population": 56717156
+    },
+    {
+      "country": "South Korea",
+      "continent": "Asia",
+      "cases": 20182,
+      "deaths": 324,
+      "population": 51466201
+    },
+    {
+      "country": "Sri Lanka",
+      "continent": "Asia",
+      "cases": 3049,
+      "deaths": 12,
+      "population": 21444000
+    },
+    {
+      "country": "Sweden",
+      "continent": "Europe",
+      "cases": 84379,
+      "deaths": 5821,
+      "population": 10067744
+    },
+    {
+      "country": "Switzerland",
+      "continent": "Europe",
+      "cases": 42177,
+      "deaths": 2006,
+      "population": 8466017
+    },
+    {
+      "country": "Thailand",
+      "continent": "Asia",
+      "cases": 3412,
+      "deaths": 58,
+      "population": 69037513
+    },
+    {
+      "country": "Togo",
+      "continent": "Africa",
+      "cases": 1400,
+      "deaths": 28,
+      "population": 7797694
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "continent": "North America",
+      "cases": 1759,
+      "deaths": 22,
+      "population": 1369125
+    },
+    {
+      "country": "Tunisia",
+      "continent": "Africa",
+      "cases": 3803,
+      "deaths": 77,
+      "population": 11532127
+    },
+    {
+      "country": "Turkey",
+      "continent": "Asia",
+      "cases": 270133,
+      "deaths": 6370,
+      "population": 80745020
+    },
+    {
+      "country": "Uganda",
+      "continent": "Africa",
+      "cases": 2972,
+      "deaths": 32,
+      "population": 42862958
+    },
+    {
+      "country": "Ukraine",
+      "continent": "Europe",
+      "cases": 124132,
+      "deaths": 2605,
+      "population": 44831159
+    },
+    {
+      "country": "United Arab Emirates",
+      "continent": "Asia",
+      "cases": 70231,
+      "deaths": 384,
+      "population": 9400145
+    },
+    {
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "cases": 338083,
+      "deaths": 41589,
+      "population": 66022273
+    },
+    {
+      "country": "United States",
+      "continent": "North America",
+      "cases": 6025593,
+      "deaths": 184271,
+      "population": 325719178
+    },
+    {
+      "country": "Uruguay",
+      "continent": "South America",
+      "cases": 1595,
+      "deaths": 44,
+      "population": 3456750
+    },
+    {
+      "country": "Vietnam",
+      "continent": "Asia",
+      "cases": 1044,
+      "deaths": 34,
+      "population": 95540800
+    },
+    {
+      "country": "Zambia",
+      "continent": "Africa",
+      "cases": 12097,
+      "deaths": 288,
+      "population": 17094130
+    },
+    {
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "cases": 6497,
+      "deaths": 202,
+      "population": 16529904
+    }
+  ],
+  "2020-09": [
+    {
+      "country": "Albania",
+      "continent": "Europe",
+      "cases": 13649,
+      "deaths": 387,
+      "population": 2873457
+    },
+    {
+      "country": "Algeria",
+      "continent": "Africa",
+      "cases": 51530,
+      "deaths": 1736,
+      "population": 41318142
+    },
+    {
+      "country": "Argentina",
+      "continent": "South America",
+      "cases": 751001,
+      "deaths": 16937,
+      "population": 44271041
+    },
+    {
+      "country": "Armenia",
+      "continent": "Europe",
+      "cases": 50359,
+      "deaths": 959,
+      "population": 2930450
+    },
+    {
+      "country": "Australia",
+      "continent": "Oceania",
+      "cases": 27096,
+      "deaths": 888,
+      "population": 24598933
+    },
+    {
+      "country": "Austria",
+      "continent": "Europe",
+      "cases": 44813,
+      "deaths": 799,
+      "population": 8809212
+    },
+    {
+      "country": "Bahrain",
+      "continent": "Asia",
+      "cases": 70864,
+      "deaths": 251,
+      "population": 1492584
+    },
+    {
+      "country": "Bangladesh",
+      "continent": "Asia",
+      "cases": 363479,
+      "deaths": 5251,
+      "population": 164669751
+    },
+    {
+      "country": "Belarus",
+      "continent": "Europe",
+      "cases": 78631,
+      "deaths": 833,
+      "population": 9507875
+    },
+    {
+      "country": "Belgium",
+      "continent": "Europe",
+      "cases": 118452,
+      "deaths": 10016,
+      "population": 11372068
+    },
+    {
+      "country": "Bhutan",
+      "continent": "Asia",
+      "cases": 282,
+      "deaths": 0,
+      "population": 807610
+    },
+    {
+      "country": "Bolivia",
+      "continent": "South America",
+      "cases": 135311,
+      "deaths": 7965,
+      "population": 11051600
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "continent": "Europe",
+      "cases": 27469,
+      "deaths": 856,
+      "population": 3507017
+    },
+    {
+      "country": "Bulgaria",
+      "continent": "Europe",
+      "cases": 20833,
+      "deaths": 825,
+      "population": 7075991
+    },
+    {
+      "country": "Canada",
+      "continent": "North America",
+      "cases": 161107,
+      "deaths": 9391,
+      "population": 36708083
+    },
+    {
+      "country": "Cape Verde",
+      "continent": "Africa",
+      "cases": 6024,
+      "deaths": 60,
+      "population": 546388
+    },
+    {
+      "country": "Chile",
+      "continent": "South America",
+      "cases": 462991,
+      "deaths": 12741,
+      "population": 18054726
+    },
+    {
+      "country": "Colombia",
+      "continent": "South America",
+      "cases": 829679,
+      "deaths": 25998,
+      "population": 49065615
+    },
+    {
+      "country": "Costa Rica",
+      "continent": "North America",
+      "cases": 75760,
+      "deaths": 904,
+      "population": 4905769
+    },
+    {
+      "country": "Croatia",
+      "continent": "Europe",
+      "cases": 16593,
+      "deaths": 280,
+      "population": 4125700
+    },
+    {
+      "country": "Cuba",
+      "continent": "North America",
+      "cases": 5597,
+      "deaths": 122,
+      "population": 11484636
+    },
+    {
+      "country": "Cyprus",
+      "continent": "Europe",
+      "cases": 1755,
+      "deaths": 22,
+      "population": 1179551
+    },
+    {
+      "country": "Denmark",
+      "continent": "Europe",
+      "cases": 28479,
+      "deaths": 650,
+      "population": 5769603
+    },
+    {
+      "country": "Dominican Republic",
+      "continent": "North America",
+      "cases": 112209,
+      "deaths": 2105,
+      "population": 10766998
+    },
+    {
+      "country": "Ecuador",
+      "continent": "South America",
+      "cases": 137047,
+      "deaths": 11355,
+      "population": 16624858
+    },
+    {
+      "country": "El Salvador",
+      "continent": "North America",
+      "cases": 29077,
+      "deaths": 843,
+      "population": 6377853
+    },
+    {
+      "country": "Estonia",
+      "continent": "Europe",
+      "cases": 3371,
+      "deaths": 64,
+      "population": 1315480
+    },
+    {
+      "country": "Ethiopia",
+      "continent": "Africa",
+      "cases": 75368,
+      "deaths": 1198,
+      "population": 104957438
+    },
+    {
+      "country": "Fiji",
+      "continent": "Oceania",
+      "cases": 32,
+      "deaths": 2,
+      "population": 905502
+    },
+    {
+      "country": "Finland",
+      "continent": "Europe",
+      "cases": 9992,
+      "deaths": 344,
+      "population": 5511303
+    },
+    {
+      "country": "France",
+      "continent": "Europe",
+      "cases": 605893,
+      "deaths": 31978,
+      "population": 67118648
+    },
+    {
+      "country": "Ghana",
+      "continent": "Africa",
+      "cases": 46626,
+      "deaths": 301,
+      "population": 28833629
+    },
+    {
+      "country": "Greece",
+      "continent": "Europe",
+      "cases": 18475,
+      "deaths": 391,
+      "population": 10760421
+    },
+    {
+      "country": "Guatemala",
+      "continent": "North America",
+      "cases": 91746,
+      "deaths": 3246,
+      "population": 16913503
+    },
+    {
+      "country": "Hungary",
+      "continent": "Europe",
+      "cases": 26461,
+      "deaths": 765,
+      "population": 9781127
+    },
+    {
+      "country": "Iceland",
+      "continent": "Europe",
+      "cases": 2728,
+      "deaths": 10,
+      "population": 341284
+    },
+    {
+      "country": "India",
+      "continent": "Asia",
+      "cases": 6312584,
+      "deaths": 98678,
+      "population": 1339180127
+    },
+    {
+      "country": "Indonesia",
+      "continent": "Asia",
+      "cases": 287008,
+      "deaths": 10740,
+      "population": 263991379
+    },
+    {
+      "country": "Iran",
+      "continent": "Asia",
+      "cases": 457219,
+      "deaths": 26169,
+      "population": 81162788
+    },
+    {
+      "country": "Iraq",
+      "continent": "Asia",
+      "cases": 362981,
+      "deaths": 9181,
+      "population": 38274618
+    },
+    {
+      "country": "Ireland",
+      "continent": "Europe",
+      "cases": 36155,
+      "deaths": 1804,
+      "population": 4813608
+    },
+    {
+      "country": "Israel",
+      "continent": "Asia",
+      "cases": 247411,
+      "deaths": 1604,
+      "population": 8712400
+    },
+    {
+      "country": "Italy",
+      "continent": "Europe",
+      "cases": 314861,
+      "deaths": 35894,
+      "population": 60551416
+    },
+    {
+      "country": "Jamaica",
+      "continent": "North America",
+      "cases": 6482,
+      "deaths": 107,
+      "population": 2890299
+    },
+    {
+      "country": "Japan",
+      "continent": "Asia",
+      "cases": 83591,
+      "deaths": 1575,
+      "population": 126785797
+    },
+    {
+      "country": "Jordan",
+      "continent": "Asia",
+      "cases": 11825,
+      "deaths": 61,
+      "population": 9702353
+    },
+    {
+      "country": "Kazakhstan",
+      "continent": "Asia",
+      "cases": 140707,
+      "deaths": 2078,
+      "population": 18037646
+    },
+    {
+      "country": "Kenya",
+      "continent": "Africa",
+      "cases": 38529,
+      "deaths": 711,
+      "population": 49699862
+    },
+    {
+      "country": "Kuwait",
+      "continent": "Asia",
+      "cases": 105182,
+      "deaths": 610,
+      "population": 4136528
+    },
+    {
+      "country": "Latvia",
+      "continent": "Europe",
+      "cases": 1824,
+      "deaths": 37,
+      "population": 1940740
+    },
+    {
+      "country": "Libya",
+      "continent": "Africa",
+      "cases": 34525,
+      "deaths": 551,
+      "population": 6374616
+    },
+    {
+      "country": "Lithuania",
+      "continent": "Europe",
+      "cases": 4688,
+      "deaths": 77,
+      "population": 2827721
+    },
+    {
+      "country": "Luxembourg",
+      "continent": "Europe",
+      "cases": 8509,
+      "deaths": 124,
+      "population": 599449
+    },
+    {
+      "country": "Madagascar",
+      "continent": "Africa",
+      "cases": 16408,
+      "deaths": 230,
+      "population": 25570895
+    },
+    {
+      "country": "Malawi",
+      "continent": "Africa",
+      "cases": 5773,
+      "deaths": 179,
+      "population": 18622104
+    },
+    {
+      "country": "Malaysia",
+      "continent": "Asia",
+      "cases": 11224,
+      "deaths": 136,
+      "population": 31624264
+    },
+    {
+      "country": "Malta",
+      "continent": "Europe",
+      "cases": 3058,
+      "deaths": 35,
+      "population": 465292
+    },
+    {
+      "country": "Mauritania",
+      "continent": "Africa",
+      "cases": 7502,
+      "deaths": 161,
+      "population": 4420184
+    },
+    {
+      "country": "Mexico",
+      "continent": "North America",
+      "cases": 743216,
+      "deaths": 77646,
+      "population": 129163276
+    },
+    {
+      "country": "Mongolia",
+      "continent": "Asia",
+      "cases": 313,
+      "deaths": 0,
+      "population": 3075647
+    },
+    {
+      "country": "Morocco",
+      "continent": "Africa",
+      "cases": 123653,
+      "deaths": 2194,
+      "population": 35739580
+    },
+    {
+      "country": "Mozambique",
+      "continent": "Africa",
+      "cases": 8728,
+      "deaths": 61,
+      "population": 29668834
+    },
+    {
+      "country": "Myanmar",
+      "continent": "Asia",
+      "cases": 13373,
+      "deaths": 310,
+      "population": 53370609
+    },
+    {
+      "country": "Namibia",
+      "continent": "Africa",
+      "cases": 11265,
+      "deaths": 121,
+      "population": 2533794
+    },
+    {
+      "country": "Nepal",
+      "continent": "Asia",
+      "cases": 77817,
+      "deaths": 498,
+      "population": 29304998
+    },
+    {
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "cases": 1848,
+      "deaths": 25,
+      "population": 4793900
+    },
+    {
+      "country": "Nigeria",
+      "continent": "Africa",
+      "cases": 58848,
+      "deaths": 1112,
+      "population": 190886311
+    },
+    {
+      "country": "Norway",
+      "continent": "Europe",
+      "cases": 14027,
+      "deaths": 274,
+      "population": 5282223
+    },
+    {
+      "country": "Oman",
+      "continent": "Asia",
+      "cases": 98585,
+      "deaths": 935,
+      "population": 4636262
+    },
+    {
+      "country": "Pakistan",
+      "continent": "Asia",
+      "cases": 312806,
+      "deaths": 6484,
+      "population": 197015955
+    },
+    {
+      "country": "Panama",
+      "continent": "North America",
+      "cases": 112595,
+      "deaths": 2372,
+      "population": 4098587
+    },
+    {
+      "country": "Paraguay",
+      "continent": "South America",
+      "cases": 40758,
+      "deaths": 857,
+      "population": 6811297
+    },
+    {
+      "country": "Peru",
+      "continent": "South America",
+      "cases": 811768,
+      "deaths": 32396,
+      "population": 32165485
+    },
+    {
+      "country": "Philippines",
+      "continent": "Asia",
+      "cases": 311694,
+      "deaths": 5504,
+      "population": 104918090
+    },
+    {
+      "country": "Poland",
+      "continent": "Europe",
+      "cases": 91514,
+      "deaths": 2513,
+      "population": 37975841
+    },
+    {
+      "country": "Portugal",
+      "continent": "Europe",
+      "cases": 75542,
+      "deaths": 1971,
+      "population": 10293718
+    },
+    {
+      "country": "Qatar",
+      "continent": "Asia",
+      "cases": 125760,
+      "deaths": 214,
+      "population": 2639211
+    },
+    {
+      "country": "Romania",
+      "continent": "Europe",
+      "cases": 127572,
+      "deaths": 4825,
+      "population": 19586539
+    },
+    {
+      "country": "Russia",
+      "continent": "Asia",
+      "cases": 1170799,
+      "deaths": 20630,
+      "population": 144495044
+    },
+    {
+      "country": "Rwanda",
+      "continent": "Africa",
+      "cases": 4840,
+      "deaths": 29,
+      "population": 12208407
+    },
+    {
+      "country": "Saudi Arabia",
+      "continent": "Asia",
+      "cases": 334605,
+      "deaths": 4768,
+      "population": 32938213
+    },
+    {
+      "country": "Senegal",
+      "continent": "Africa",
+      "cases": 14982,
+      "deaths": 311,
+      "population": 15850567
+    },
+    {
+      "country": "Serbia",
+      "continent": "Europe",
+      "cases": 33551,
+      "deaths": 749,
+      "population": 7022268
+    },
+    {
+      "country": "Slovakia",
+      "continent": "Europe",
+      "cases": 10141,
+      "deaths": 48,
+      "population": 5439892
+    },
+    {
+      "country": "Slovenia",
+      "continent": "Europe",
+      "cases": 5690,
+      "deaths": 150,
+      "population": 2066748
+    },
+    {
+      "country": "South Africa",
+      "continent": "Africa",
+      "cases": 674339,
+      "deaths": 16734,
+      "population": 56717156
+    },
+    {
+      "country": "South Korea",
+      "continent": "Asia",
+      "cases": 23889,
+      "deaths": 415,
+      "population": 51466201
+    },
+    {
+      "country": "Sri Lanka",
+      "continent": "Asia",
+      "cases": 3380,
+      "deaths": 13,
+      "population": 21444000
+    },
+    {
+      "country": "Sweden",
+      "continent": "Europe",
+      "cases": 92863,
+      "deaths": 5893,
+      "population": 10067744
+    },
+    {
+      "country": "Switzerland",
+      "continent": "Europe",
+      "cases": 53282,
+      "deaths": 2074,
+      "population": 8466017
+    },
+    {
+      "country": "Thailand",
+      "continent": "Asia",
+      "cases": 3569,
+      "deaths": 59,
+      "population": 69037513
+    },
+    {
+      "country": "Togo",
+      "continent": "Africa",
+      "cases": 1784,
+      "deaths": 48,
+      "population": 7797694
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "continent": "North America",
+      "cases": 4531,
+      "deaths": 76,
+      "population": 1369125
+    },
+    {
+      "country": "Tunisia",
+      "continent": "Africa",
+      "cases": 18413,
+      "deaths": 265,
+      "population": 11532127
+    },
+    {
+      "country": "Turkey",
+      "continent": "Asia",
+      "cases": 318663,
+      "deaths": 8195,
+      "population": 80745020
+    },
+    {
+      "country": "Uganda",
+      "continent": "Africa",
+      "cases": 8129,
+      "deaths": 75,
+      "population": 42862958
+    },
+    {
+      "country": "Ukraine",
+      "continent": "Europe",
+      "cases": 214446,
+      "deaths": 4221,
+      "population": 44831159
+    },
+    {
+      "country": "United Arab Emirates",
+      "continent": "Asia",
+      "cases": 94190,
+      "deaths": 419,
+      "population": 9400145
+    },
+    {
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "cases": 455848,
+      "deaths": 42233,
+      "population": 66022273
+    },
+    {
+      "country": "United States",
+      "continent": "North America",
+      "cases": 7231832,
+      "deaths": 207719,
+      "population": 325719178
+    },
+    {
+      "country": "Uruguay",
+      "continent": "South America",
+      "cases": 2046,
+      "deaths": 48,
+      "population": 3456750
+    },
+    {
+      "country": "Vietnam",
+      "continent": "Asia",
+      "cases": 1094,
+      "deaths": 35,
+      "population": 95540800
+    },
+    {
+      "country": "Zambia",
+      "continent": "Africa",
+      "cases": 14759,
+      "deaths": 332,
+      "population": 17094130
+    },
+    {
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "cases": 7838,
+      "deaths": 228,
+      "population": 16529904
+    }
+  ],
+  "2020-10": [
+    {
+      "country": "Albania",
+      "continent": "Europe",
+      "cases": 20875,
+      "deaths": 509,
+      "population": 2873457
+    },
+    {
+      "country": "Algeria",
+      "continent": "Africa",
+      "cases": 57942,
+      "deaths": 1964,
+      "population": 41318142
+    },
+    {
+      "country": "Argentina",
+      "continent": "South America",
+      "cases": 1166924,
+      "deaths": 31002,
+      "population": 44271041
+    },
+    {
+      "country": "Armenia",
+      "continent": "Europe",
+      "cases": 89813,
+      "deaths": 1341,
+      "population": 2930450
+    },
+    {
+      "country": "Australia",
+      "continent": "Oceania",
+      "cases": 27595,
+      "deaths": 907,
+      "population": 24598933
+    },
+    {
+      "country": "Austria",
+      "continent": "Europe",
+      "cases": 104925,
+      "deaths": 1109,
+      "population": 8809212
+    },
+    {
+      "country": "Bahrain",
+      "continent": "Asia",
+      "cases": 81645,
+      "deaths": 321,
+      "population": 1492584
+    },
+    {
+      "country": "Bangladesh",
+      "continent": "Asia",
+      "cases": 407684,
+      "deaths": 5923,
+      "population": 164669751
+    },
+    {
+      "country": "Belarus",
+      "continent": "Europe",
+      "cases": 98482,
+      "deaths": 980,
+      "population": 9507875
+    },
+    {
+      "country": "Belgium",
+      "continent": "Europe",
+      "cases": 429229,
+      "deaths": 11625,
+      "population": 11372068
+    },
+    {
+      "country": "Bhutan",
+      "continent": "Asia",
+      "cases": 349,
+      "deaths": 0,
+      "population": 807610
+    },
+    {
+      "country": "Bolivia",
+      "continent": "South America",
+      "cases": 141757,
+      "deaths": 8725,
+      "population": 11051600
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "continent": "Europe",
+      "cases": 50090,
+      "deaths": 1234,
+      "population": 3507017
+    },
+    {
+      "country": "Bulgaria",
+      "continent": "Europe",
+      "cases": 52844,
+      "deaths": 1279,
+      "population": 7075991
+    },
+    {
+      "country": "Canada",
+      "continent": "North America",
+      "cases": 237313,
+      "deaths": 10276,
+      "population": 36708083
+    },
+    {
+      "country": "Cape Verde",
+      "continent": "Africa",
+      "cases": 8793,
+      "deaths": 95,
+      "population": 546388
+    },
+    {
+      "country": "Chile",
+      "continent": "South America",
+      "cases": 510256,
+      "deaths": 14207,
+      "population": 18054726
+    },
+    {
+      "country": "Colombia",
+      "continent": "South America",
+      "cases": 1074184,
+      "deaths": 31314,
+      "population": 49065615
+    },
+    {
+      "country": "Costa Rica",
+      "continent": "North America",
+      "cases": 109971,
+      "deaths": 1385,
+      "population": 4905769
+    },
+    {
+      "country": "Croatia",
+      "continent": "Europe",
+      "cases": 49316,
+      "deaths": 546,
+      "population": 4125700
+    },
+    {
+      "country": "Cuba",
+      "continent": "North America",
+      "cases": 6887,
+      "deaths": 128,
+      "population": 11484636
+    },
+    {
+      "country": "Cyprus",
+      "continent": "Europe",
+      "cases": 4366,
+      "deaths": 26,
+      "population": 1179551
+    },
+    {
+      "country": "Denmark",
+      "continent": "Europe",
+      "cases": 46863,
+      "deaths": 721,
+      "population": 5769603
+    },
+    {
+      "country": "Dominican Republic",
+      "continent": "North America",
+      "cases": 127018,
+      "deaths": 2245,
+      "population": 10766998
+    },
+    {
+      "country": "Ecuador",
+      "continent": "South America",
+      "cases": 168192,
+      "deaths": 12670,
+      "population": 16624858
+    },
+    {
+      "country": "El Salvador",
+      "continent": "North America",
+      "cases": 33445,
+      "deaths": 975,
+      "population": 6377853
+    },
+    {
+      "country": "Estonia",
+      "continent": "Europe",
+      "cases": 4905,
+      "deaths": 73,
+      "population": 1315480
+    },
+    {
+      "country": "Ethiopia",
+      "continent": "Africa",
+      "cases": 96169,
+      "deaths": 1469,
+      "population": 104957438
+    },
+    {
+      "country": "Fiji",
+      "continent": "Oceania",
+      "cases": 34,
+      "deaths": 2,
+      "population": 905502
+    },
+    {
+      "country": "Finland",
+      "continent": "Europe",
+      "cases": 16113,
+      "deaths": 358,
+      "population": 5511303
+    },
+    {
+      "country": "France",
+      "continent": "Europe",
+      "cases": 1414364,
+      "deaths": 36827,
+      "population": 67118648
+    },
+    {
+      "country": "Ghana",
+      "continent": "Africa",
+      "cases": 48055,
+      "deaths": 320,
+      "population": 28833629
+    },
+    {
+      "country": "Greece",
+      "continent": "Europe",
+      "cases": 39251,
+      "deaths": 626,
+      "population": 10760421
+    },
+    {
+      "country": "Guatemala",
+      "continent": "North America",
+      "cases": 107939,
+      "deaths": 3729,
+      "population": 16913503
+    },
+    {
+      "country": "Hungary",
+      "continent": "Europe",
+      "cases": 75321,
+      "deaths": 1750,
+      "population": 9781127
+    },
+    {
+      "country": "Iceland",
+      "continent": "Europe",
+      "cases": 4865,
+      "deaths": 12,
+      "population": 341284
+    },
+    {
+      "country": "India",
+      "continent": "Asia",
+      "cases": 8184082,
+      "deaths": 122111,
+      "population": 1339180127
+    },
+    {
+      "country": "Indonesia",
+      "continent": "Asia",
+      "cases": 410088,
+      "deaths": 13869,
+      "population": 263991379
+    },
+    {
+      "country": "Iran",
+      "continent": "Asia",
+      "cases": 612772,
+      "deaths": 34864,
+      "population": 81162788
+    },
+    {
+      "country": "Iraq",
+      "continent": "Asia",
+      "cases": 472630,
+      "deaths": 10910,
+      "population": 38274618
+    },
+    {
+      "country": "Ireland",
+      "continent": "Europe",
+      "cases": 61456,
+      "deaths": 1913,
+      "population": 4813608
+    },
+    {
+      "country": "Israel",
+      "continent": "Asia",
+      "cases": 314349,
+      "deaths": 2561,
+      "population": 8712400
+    },
+    {
+      "country": "Italy",
+      "continent": "Europe",
+      "cases": 679430,
+      "deaths": 38618,
+      "population": 60551416
+    },
+    {
+      "country": "Jamaica",
+      "continent": "North America",
+      "cases": 9094,
+      "deaths": 206,
+      "population": 2890299
+    },
+    {
+      "country": "Japan",
+      "continent": "Asia",
+      "cases": 101327,
+      "deaths": 1769,
+      "population": 126785797
+    },
+    {
+      "country": "Jordan",
+      "continent": "Asia",
+      "cases": 72607,
+      "deaths": 829,
+      "population": 9702353
+    },
+    {
+      "country": "Kazakhstan",
+      "continent": "Asia",
+      "cases": 149699,
+      "deaths": 2226,
+      "population": 18037646
+    },
+    {
+      "country": "Kenya",
+      "continent": "Africa",
+      "cases": 55192,
+      "deaths": 981,
+      "population": 49699862
+    },
+    {
+      "country": "Kuwait",
+      "continent": "Asia",
+      "cases": 125926,
+      "deaths": 779,
+      "population": 4136528
+    },
+    {
+      "country": "Latvia",
+      "continent": "Europe",
+      "cases": 5894,
+      "deaths": 71,
+      "population": 1940740
+    },
+    {
+      "country": "Libya",
+      "continent": "Africa",
+      "cases": 61095,
+      "deaths": 857,
+      "population": 6374616
+    },
+    {
+      "country": "Lithuania",
+      "continent": "Europe",
+      "cases": 14815,
+      "deaths": 152,
+      "population": 2827721
+    },
+    {
+      "country": "Luxembourg",
+      "continent": "Europe",
+      "cases": 17134,
+      "deaths": 152,
+      "population": 599449
+    },
+    {
+      "country": "Madagascar",
+      "continent": "Africa",
+      "cases": 17111,
+      "deaths": 244,
+      "population": 25570895
+    },
+    {
+      "country": "Malawi",
+      "continent": "Africa",
+      "cases": 5930,
+      "deaths": 184,
+      "population": 18622104
+    },
+    {
+      "country": "Malaysia",
+      "continent": "Asia",
+      "cases": 31548,
+      "deaths": 249,
+      "population": 31624264
+    },
+    {
+      "country": "Malta",
+      "continent": "Europe",
+      "cases": 6042,
+      "deaths": 62,
+      "population": 465292
+    },
+    {
+      "country": "Mauritania",
+      "continent": "Africa",
+      "cases": 7703,
+      "deaths": 163,
+      "population": 4420184
+    },
+    {
+      "country": "Mexico",
+      "continent": "North America",
+      "cases": 924962,
+      "deaths": 91753,
+      "population": 129163276
+    },
+    {
+      "country": "Mongolia",
+      "continent": "Asia",
+      "cases": 346,
+      "deaths": 0,
+      "population": 3075647
+    },
+    {
+      "country": "Morocco",
+      "continent": "Africa",
+      "cases": 219084,
+      "deaths": 3695,
+      "population": 35739580
+    },
+    {
+      "country": "Mozambique",
+      "continent": "Africa",
+      "cases": 12869,
+      "deaths": 92,
+      "population": 29668834
+    },
+    {
+      "country": "Myanmar",
+      "continent": "Asia",
+      "cases": 52706,
+      "deaths": 1237,
+      "population": 53370609
+    },
+    {
+      "country": "Namibia",
+      "continent": "Africa",
+      "cases": 12935,
+      "deaths": 133,
+      "population": 2533794
+    },
+    {
+      "country": "Nepal",
+      "continent": "Asia",
+      "cases": 170743,
+      "deaths": 937,
+      "population": 29304998
+    },
+    {
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "cases": 1959,
+      "deaths": 25,
+      "population": 4793900
+    },
+    {
+      "country": "Nigeria",
+      "continent": "Africa",
+      "cases": 62853,
+      "deaths": 1144,
+      "population": 190886311
+    },
+    {
+      "country": "Norway",
+      "continent": "Europe",
+      "cases": 20331,
+      "deaths": 282,
+      "population": 5282223
+    },
+    {
+      "country": "Oman",
+      "continent": "Asia",
+      "cases": 114434,
+      "deaths": 1208,
+      "population": 4636262
+    },
+    {
+      "country": "Pakistan",
+      "continent": "Asia",
+      "cases": 333970,
+      "deaths": 6823,
+      "population": 197015955
+    },
+    {
+      "country": "Panama",
+      "continent": "North America",
+      "cases": 133598,
+      "deaths": 2700,
+      "population": 4098587
+    },
+    {
+      "country": "Paraguay",
+      "continent": "South America",
+      "cases": 63185,
+      "deaths": 1404,
+      "population": 6811297
+    },
+    {
+      "country": "Peru",
+      "continent": "South America",
+      "cases": 900180,
+      "deaths": 34411,
+      "population": 32165485
+    },
+    {
+      "country": "Philippines",
+      "continent": "Asia",
+      "cases": 380729,
+      "deaths": 7221,
+      "population": 104918090
+    },
+    {
+      "country": "Poland",
+      "continent": "Europe",
+      "cases": 362731,
+      "deaths": 5631,
+      "population": 37975841
+    },
+    {
+      "country": "Portugal",
+      "continent": "Europe",
+      "cases": 141279,
+      "deaths": 2507,
+      "population": 10293718
+    },
+    {
+      "country": "Qatar",
+      "continent": "Asia",
+      "cases": 132556,
+      "deaths": 232,
+      "population": 2639211
+    },
+    {
+      "country": "Romania",
+      "continent": "Europe",
+      "cases": 241339,
+      "deaths": 6968,
+      "population": 19586539
+    },
+    {
+      "country": "Russia",
+      "continent": "Asia",
+      "cases": 1606267,
+      "deaths": 27787,
+      "population": 144495044
+    },
+    {
+      "country": "Rwanda",
+      "continent": "Africa",
+      "cases": 5137,
+      "deaths": 35,
+      "population": 12208407
+    },
+    {
+      "country": "Saudi Arabia",
+      "continent": "Asia",
+      "cases": 347282,
+      "deaths": 5402,
+      "population": 32938213
+    },
+    {
+      "country": "Senegal",
+      "continent": "Africa",
+      "cases": 15616,
+      "deaths": 324,
+      "population": 15850567
+    },
+    {
+      "country": "Serbia",
+      "continent": "Europe",
+      "cases": 46954,
+      "deaths": 820,
+      "population": 7022268
+    },
+    {
+      "country": "Slovakia",
+      "continent": "Europe",
+      "cases": 57664,
+      "deaths": 219,
+      "population": 5439892
+    },
+    {
+      "country": "Slovenia",
+      "continent": "Europe",
+      "cases": 34307,
+      "deaths": 338,
+      "population": 2066748
+    },
+    {
+      "country": "South Africa",
+      "continent": "Africa",
+      "cases": 725452,
+      "deaths": 19276,
+      "population": 56717156
+    },
+    {
+      "country": "South Korea",
+      "continent": "Asia",
+      "cases": 26635,
+      "deaths": 466,
+      "population": 51466201
+    },
+    {
+      "country": "Sri Lanka",
+      "continent": "Asia",
+      "cases": 10663,
+      "deaths": 20,
+      "population": 21444000
+    },
+    {
+      "country": "Sweden",
+      "continent": "Europe",
+      "cases": 124355,
+      "deaths": 5938,
+      "population": 10067744
+    },
+    {
+      "country": "Switzerland",
+      "continent": "Europe",
+      "cases": 154251,
+      "deaths": 2297,
+      "population": 8466017
+    },
+    {
+      "country": "Thailand",
+      "continent": "Asia",
+      "cases": 3784,
+      "deaths": 59,
+      "population": 69037513
+    },
+    {
+      "country": "Togo",
+      "continent": "Africa",
+      "cases": 2331,
+      "deaths": 57,
+      "population": 7797694
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "continent": "North America",
+      "cases": 5692,
+      "deaths": 108,
+      "population": 1369125
+    },
+    {
+      "country": "Tunisia",
+      "continent": "Africa",
+      "cases": 59813,
+      "deaths": 1317,
+      "population": 11532127
+    },
+    {
+      "country": "Turkey",
+      "continent": "Asia",
+      "cases": 375367,
+      "deaths": 10252,
+      "population": 80745020
+    },
+    {
+      "country": "Uganda",
+      "continent": "Africa",
+      "cases": 12495,
+      "deaths": 111,
+      "population": 42862958
+    },
+    {
+      "country": "Ukraine",
+      "continent": "Europe",
+      "cases": 399330,
+      "deaths": 7399,
+      "population": 44831159
+    },
+    {
+      "country": "United Arab Emirates",
+      "continent": "Asia",
+      "cases": 132629,
+      "deaths": 495,
+      "population": 9400145
+    },
+    {
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "cases": 1014795,
+      "deaths": 46645,
+      "population": 66022273
+    },
+    {
+      "country": "United States",
+      "continent": "North America",
+      "cases": 9158771,
+      "deaths": 232317,
+      "population": 325719178
+    },
+    {
+      "country": "Uruguay",
+      "continent": "South America",
+      "cases": 3124,
+      "deaths": 58,
+      "population": 3456750
+    },
+    {
+      "country": "Vietnam",
+      "continent": "Asia",
+      "cases": 1180,
+      "deaths": 35,
+      "population": 95540800
+    },
+    {
+      "country": "Zambia",
+      "continent": "Africa",
+      "cases": 16432,
+      "deaths": 349,
+      "population": 17094130
+    },
+    {
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "cases": 8367,
+      "deaths": 243,
+      "population": 16529904
+    }
+  ],
+  "2020-11": [
+    {
+      "country": "Albania",
+      "continent": "Europe",
+      "cases": 38182,
+      "deaths": 810,
+      "population": 2873457
+    },
+    {
+      "country": "Algeria",
+      "continent": "Africa",
+      "cases": 83199,
+      "deaths": 2431,
+      "population": 41318142
+    },
+    {
+      "country": "Argentina",
+      "continent": "South America",
+      "cases": 1424533,
+      "deaths": 38730,
+      "population": 44271041
+    },
+    {
+      "country": "Armenia",
+      "continent": "Europe",
+      "cases": 135124,
+      "deaths": 2164,
+      "population": 2930450
+    },
+    {
+      "country": "Australia",
+      "continent": "Oceania",
+      "cases": 27912,
+      "deaths": 908,
+      "population": 24598933
+    },
+    {
+      "country": "Austria",
+      "continent": "Europe",
+      "cases": 282456,
+      "deaths": 3184,
+      "population": 8809212
+    },
+    {
+      "country": "Bahrain",
+      "continent": "Asia",
+      "cases": 86956,
+      "deaths": 341,
+      "population": 1492584
+    },
+    {
+      "country": "Bangladesh",
+      "continent": "Asia",
+      "cases": 464932,
+      "deaths": 6644,
+      "population": 164669751
+    },
+    {
+      "country": "Belarus",
+      "continent": "Europe",
+      "cases": 136647,
+      "deaths": 1158,
+      "population": 9507875
+    },
+    {
+      "country": "Belgium",
+      "continent": "Europe",
+      "cases": 577345,
+      "deaths": 16645,
+      "population": 11372068
+    },
+    {
+      "country": "Bhutan",
+      "continent": "Asia",
+      "cases": 410,
+      "deaths": 0,
+      "population": 807610
+    },
+    {
+      "country": "Bolivia",
+      "continent": "South America",
+      "cases": 144708,
+      "deaths": 8957,
+      "population": 11051600
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "continent": "Europe",
+      "cases": 87901,
+      "deaths": 2681,
+      "population": 3507017
+    },
+    {
+      "country": "Bulgaria",
+      "continent": "Europe",
+      "cases": 145300,
+      "deaths": 4035,
+      "population": 7075991
+    },
+    {
+      "country": "Canada",
+      "continent": "North America",
+      "cases": 381557,
+      "deaths": 12239,
+      "population": 36708083
+    },
+    {
+      "country": "Cape Verde",
+      "continent": "Africa",
+      "cases": 10761,
+      "deaths": 105,
+      "population": 546388
+    },
+    {
+      "country": "Chile",
+      "continent": "South America",
+      "cases": 551743,
+      "deaths": 15410,
+      "population": 18054726
+    },
+    {
+      "country": "Colombia",
+      "continent": "South America",
+      "cases": 1316806,
+      "deaths": 36766,
+      "population": 49065615
+    },
+    {
+      "country": "Costa Rica",
+      "continent": "North America",
+      "cases": 139638,
+      "deaths": 1726,
+      "population": 4905769
+    },
+    {
+      "country": "Croatia",
+      "continent": "Europe",
+      "cases": 128442,
+      "deaths": 1786,
+      "population": 4125700
+    },
+    {
+      "country": "Cuba",
+      "continent": "North America",
+      "cases": 8284,
+      "deaths": 135,
+      "population": 11484636
+    },
+    {
+      "country": "Cyprus",
+      "continent": "Europe",
+      "cases": 10565,
+      "deaths": 49,
+      "population": 1179551
+    },
+    {
+      "country": "Denmark",
+      "continent": "Europe",
+      "cases": 81002,
+      "deaths": 837,
+      "population": 5769603
+    },
+    {
+      "country": "Dominican Republic",
+      "continent": "North America",
+      "cases": 143988,
+      "deaths": 2331,
+      "population": 10766998
+    },
+    {
+      "country": "Ecuador",
+      "continent": "South America",
+      "cases": 192685,
+      "deaths": 13461,
+      "population": 16624858
+    },
+    {
+      "country": "El Salvador",
+      "continent": "North America",
+      "cases": 38405,
+      "deaths": 1114,
+      "population": 6377853
+    },
+    {
+      "country": "Estonia",
+      "continent": "Europe",
+      "cases": 12308,
+      "deaths": 118,
+      "population": 1315480
+    },
+    {
+      "country": "Ethiopia",
+      "continent": "Africa",
+      "cases": 110074,
+      "deaths": 1706,
+      "population": 104957438
+    },
+    {
+      "country": "Fiji",
+      "continent": "Oceania",
+      "cases": 42,
+      "deaths": 2,
+      "population": 905502
+    },
+    {
+      "country": "Finland",
+      "continent": "Europe",
+      "cases": 24912,
+      "deaths": 399,
+      "population": 5511303
+    },
+    {
+      "country": "France",
+      "continent": "Europe",
+      "cases": 2276874,
+      "deaths": 52819,
+      "population": 67118648
+    },
+    {
+      "country": "Ghana",
+      "continent": "Africa",
+      "cases": 51667,
+      "deaths": 323,
+      "population": 28833629
+    },
+    {
+      "country": "Greece",
+      "continent": "Europe",
+      "cases": 105271,
+      "deaths": 2406,
+      "population": 10760421
+    },
+    {
+      "country": "Guatemala",
+      "continent": "North America",
+      "cases": 122062,
+      "deaths": 4171,
+      "population": 16913503
+    },
+    {
+      "country": "Hungary",
+      "continent": "Europe",
+      "cases": 217122,
+      "deaths": 4823,
+      "population": 9781127
+    },
+    {
+      "country": "Iceland",
+      "continent": "Europe",
+      "cases": 5392,
+      "deaths": 26,
+      "population": 341284
+    },
+    {
+      "country": "India",
+      "continent": "Asia",
+      "cases": 9462809,
+      "deaths": 137621,
+      "population": 1339180127
+    },
+    {
+      "country": "Indonesia",
+      "continent": "Asia",
+      "cases": 538883,
+      "deaths": 16945,
+      "population": 263991379
+    },
+    {
+      "country": "Iran",
+      "continent": "Asia",
+      "cases": 962070,
+      "deaths": 48246,
+      "population": 81162788
+    },
+    {
+      "country": "Iraq",
+      "continent": "Asia",
+      "cases": 552549,
+      "deaths": 12258,
+      "population": 38274618
+    },
+    {
+      "country": "Ireland",
+      "continent": "Europe",
+      "cases": 72544,
+      "deaths": 2053,
+      "population": 4813608
+    },
+    {
+      "country": "Israel",
+      "continent": "Asia",
+      "cases": 337191,
+      "deaths": 2872,
+      "population": 8712400
+    },
+    {
+      "country": "Italy",
+      "continent": "Europe",
+      "cases": 1601554,
+      "deaths": 55576,
+      "population": 60551416
+    },
+    {
+      "country": "Jamaica",
+      "continent": "North America",
+      "cases": 10763,
+      "deaths": 257,
+      "population": 2890299
+    },
+    {
+      "country": "Japan",
+      "continent": "Asia",
+      "cases": 148962,
+      "deaths": 2076,
+      "population": 126785797
+    },
+    {
+      "country": "Jordan",
+      "continent": "Asia",
+      "cases": 219430,
+      "deaths": 2751,
+      "population": 9702353
+    },
+    {
+      "country": "Kazakhstan",
+      "continent": "Asia",
+      "cases": 174563,
+      "deaths": 2433,
+      "population": 18037646
+    },
+    {
+      "country": "Kenya",
+      "continent": "Africa",
+      "cases": 83618,
+      "deaths": 1469,
+      "population": 49699862
+    },
+    {
+      "country": "Kuwait",
+      "continent": "Asia",
+      "cases": 142635,
+      "deaths": 880,
+      "population": 4136528
+    },
+    {
+      "country": "Latvia",
+      "continent": "Europe",
+      "cases": 17075,
+      "deaths": 206,
+      "population": 1940740
+    },
+    {
+      "country": "Libya",
+      "continent": "Africa",
+      "cases": 82809,
+      "deaths": 1183,
+      "population": 6374616
+    },
+    {
+      "country": "Lithuania",
+      "continent": "Europe",
+      "cases": 61311,
+      "deaths": 620,
+      "population": 2827721
+    },
+    {
+      "country": "Luxembourg",
+      "continent": "Europe",
+      "cases": 34678,
+      "deaths": 321,
+      "population": 599449
+    },
+    {
+      "country": "Madagascar",
+      "continent": "Africa",
+      "cases": 17341,
+      "deaths": 251,
+      "population": 25570895
+    },
+    {
+      "country": "Malawi",
+      "continent": "Africa",
+      "cases": 6028,
+      "deaths": 185,
+      "population": 18622104
+    },
+    {
+      "country": "Malaysia",
+      "continent": "Asia",
+      "cases": 65697,
+      "deaths": 360,
+      "population": 31624264
+    },
+    {
+      "country": "Malta",
+      "continent": "Europe",
+      "cases": 9873,
+      "deaths": 137,
+      "population": 465292
+    },
+    {
+      "country": "Mauritania",
+      "continent": "Africa",
+      "cases": 8601,
+      "deaths": 177,
+      "population": 4420184
+    },
+    {
+      "country": "Mexico",
+      "continent": "North America",
+      "cases": 1113543,
+      "deaths": 105940,
+      "population": 129163276
+    },
+    {
+      "country": "Mongolia",
+      "continent": "Asia",
+      "cases": 801,
+      "deaths": 0,
+      "population": 3075647
+    },
+    {
+      "country": "Morocco",
+      "continent": "Africa",
+      "cases": 356336,
+      "deaths": 5846,
+      "population": 35739580
+    },
+    {
+      "country": "Mozambique",
+      "continent": "Africa",
+      "cases": 15701,
+      "deaths": 131,
+      "population": 29668834
+    },
+    {
+      "country": "Myanmar",
+      "continent": "Asia",
+      "cases": 90713,
+      "deaths": 1941,
+      "population": 53370609
+    },
+    {
+      "country": "Namibia",
+      "continent": "Africa",
+      "cases": 14380,
+      "deaths": 151,
+      "population": 2533794
+    },
+    {
+      "country": "Nepal",
+      "continent": "Asia",
+      "cases": 233452,
+      "deaths": 1508,
+      "population": 29304998
+    },
+    {
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "cases": 2059,
+      "deaths": 25,
+      "population": 4793900
+    },
+    {
+      "country": "Nigeria",
+      "continent": "Africa",
+      "cases": 67557,
+      "deaths": 1173,
+      "population": 190886311
+    },
+    {
+      "country": "Norway",
+      "continent": "Europe",
+      "cases": 36150,
+      "deaths": 332,
+      "population": 5282223
+    },
+    {
+      "country": "Oman",
+      "continent": "Asia",
+      "cases": 123699,
+      "deaths": 1423,
+      "population": 4636262
+    },
+    {
+      "country": "Pakistan",
+      "continent": "Asia",
+      "cases": 400482,
+      "deaths": 8091,
+      "population": 197015955
+    },
+    {
+      "country": "Panama",
+      "continent": "North America",
+      "cases": 165806,
+      "deaths": 3079,
+      "population": 4098587
+    },
+    {
+      "country": "Paraguay",
+      "continent": "South America",
+      "cases": 82424,
+      "deaths": 1756,
+      "population": 6811297
+    },
+    {
+      "country": "Peru",
+      "continent": "South America",
+      "cases": 962530,
+      "deaths": 35923,
+      "population": 32165485
+    },
+    {
+      "country": "Philippines",
+      "continent": "Asia",
+      "cases": 431630,
+      "deaths": 8392,
+      "population": 104918090
+    },
+    {
+      "country": "Poland",
+      "continent": "Europe",
+      "cases": 990811,
+      "deaths": 17150,
+      "population": 37975841
+    },
+    {
+      "country": "Portugal",
+      "continent": "Europe",
+      "cases": 298061,
+      "deaths": 4505,
+      "population": 10293718
+    },
+    {
+      "country": "Qatar",
+      "continent": "Asia",
+      "cases": 138833,
+      "deaths": 237,
+      "population": 2639211
+    },
+    {
+      "country": "Romania",
+      "continent": "Europe",
+      "cases": 475362,
+      "deaths": 11331,
+      "population": 19586539
+    },
+    {
+      "country": "Russia",
+      "continent": "Asia",
+      "cases": 2275936,
+      "deaths": 39491,
+      "population": 144495044
+    },
+    {
+      "country": "Rwanda",
+      "continent": "Africa",
+      "cases": 5934,
+      "deaths": 49,
+      "population": 12208407
+    },
+    {
+      "country": "Saudi Arabia",
+      "continent": "Asia",
+      "cases": 357360,
+      "deaths": 5896,
+      "population": 32938213
+    },
+    {
+      "country": "Senegal",
+      "continent": "Africa",
+      "cases": 16089,
+      "deaths": 333,
+      "population": 15850567
+    },
+    {
+      "country": "Serbia",
+      "continent": "Europe",
+      "cases": 175438,
+      "deaths": 1604,
+      "population": 7022268
+    },
+    {
+      "country": "Slovakia",
+      "continent": "Europe",
+      "cases": 105929,
+      "deaths": 839,
+      "population": 5439892
+    },
+    {
+      "country": "Slovenia",
+      "continent": "Europe",
+      "cases": 75814,
+      "deaths": 1435,
+      "population": 2066748
+    },
+    {
+      "country": "South Africa",
+      "continent": "Africa",
+      "cases": 790004,
+      "deaths": 21535,
+      "population": 56717156
+    },
+    {
+      "country": "South Korea",
+      "continent": "Asia",
+      "cases": 34652,
+      "deaths": 526,
+      "population": 51466201
+    },
+    {
+      "country": "Sri Lanka",
+      "continent": "Asia",
+      "cases": 23987,
+      "deaths": 118,
+      "population": 21444000
+    },
+    {
+      "country": "Sweden",
+      "continent": "Europe",
+      "cases": 243129,
+      "deaths": 6681,
+      "population": 10067744
+    },
+    {
+      "country": "Switzerland",
+      "continent": "Europe",
+      "cases": 327072,
+      "deaths": 4815,
+      "population": 8466017
+    },
+    {
+      "country": "Thailand",
+      "continent": "Asia",
+      "cases": 4008,
+      "deaths": 60,
+      "population": 69037513
+    },
+    {
+      "country": "Togo",
+      "continent": "Africa",
+      "cases": 2974,
+      "deaths": 64,
+      "population": 7797694
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "continent": "North America",
+      "cases": 6669,
+      "deaths": 120,
+      "population": 1369125
+    },
+    {
+      "country": "Tunisia",
+      "continent": "Africa",
+      "cases": 96769,
+      "deaths": 3260,
+      "population": 11532127
+    },
+    {
+      "country": "Turkey",
+      "continent": "Asia",
+      "cases": 638847,
+      "deaths": 13746,
+      "population": 80745020
+    },
+    {
+      "country": "Uganda",
+      "continent": "Africa",
+      "cases": 20459,
+      "deaths": 205,
+      "population": 42862958
+    },
+    {
+      "country": "Ukraine",
+      "continent": "Europe",
+      "cases": 752343,
+      "deaths": 12731,
+      "population": 44831159
+    },
+    {
+      "country": "United Arab Emirates",
+      "continent": "Asia",
+      "cases": 168860,
+      "deaths": 572,
+      "population": 9400145
+    },
+    {
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "cases": 1633736,
+      "deaths": 58545,
+      "population": 66022273
+    },
+    {
+      "country": "United States",
+      "continent": "North America",
+      "cases": 13655220,
+      "deaths": 271712,
+      "population": 325719178
+    },
+    {
+      "country": "Uruguay",
+      "continent": "South America",
+      "cases": 5857,
+      "deaths": 77,
+      "population": 3456750
+    },
+    {
+      "country": "Vietnam",
+      "continent": "Asia",
+      "cases": 1347,
+      "deaths": 35,
+      "population": 95540800
+    },
+    {
+      "country": "Zambia",
+      "continent": "Africa",
+      "cases": 17647,
+      "deaths": 357,
+      "population": 17094130
+    },
+    {
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "cases": 9950,
+      "deaths": 276,
+      "population": 16529904
+    }
+  ],
+  "2020-12": [
+    {
+      "country": "Albania",
+      "continent": "Europe",
+      "cases": 58316,
+      "deaths": 1181,
+      "population": 2873457
+    },
+    {
+      "country": "Algeria",
+      "continent": "Africa",
+      "cases": 99610,
+      "deaths": 2756,
+      "population": 41318142
+    },
+    {
+      "country": "Argentina",
+      "continent": "South America",
+      "cases": 1625514,
+      "deaths": 43245,
+      "population": 44271041
+    },
+    {
+      "country": "Armenia",
+      "continent": "Europe",
+      "cases": 159409,
+      "deaths": 2823,
+      "population": 2930450
+    },
+    {
+      "country": "Australia",
+      "continent": "Oceania",
+      "cases": 28425,
+      "deaths": 909,
+      "population": 24598933
+    },
+    {
+      "country": "Austria",
+      "continent": "Europe",
+      "cases": 360815,
+      "deaths": 6222,
+      "population": 8809212
+    },
+    {
+      "country": "Bahrain",
+      "continent": "Asia",
+      "cases": 92675,
+      "deaths": 352,
+      "population": 1492584
+    },
+    {
+      "country": "Bangladesh",
+      "continent": "Asia",
+      "cases": 513510,
+      "deaths": 7559,
+      "population": 164669751
+    },
+    {
+      "country": "Belarus",
+      "continent": "Europe",
+      "cases": 194284,
+      "deaths": 1424,
+      "population": 9507875
+    },
+    {
+      "country": "Belgium",
+      "continent": "Europe",
+      "cases": 646496,
+      "deaths": 19528,
+      "population": 11372068
+    },
+    {
+      "country": "Bhutan",
+      "continent": "Asia",
+      "cases": 670,
+      "deaths": 0,
+      "population": 807610
+    },
+    {
+      "country": "Bolivia",
+      "continent": "South America",
+      "cases": 160124,
+      "deaths": 9165,
+      "population": 11051600
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "continent": "Europe",
+      "cases": 110985,
+      "deaths": 4050,
+      "population": 3507017
+    },
+    {
+      "country": "Bulgaria",
+      "continent": "Europe",
+      "cases": 202266,
+      "deaths": 7576,
+      "population": 7075991
+    },
+    {
+      "country": "Canada",
+      "continent": "North America",
+      "cases": 584409,
+      "deaths": 15762,
+      "population": 36708083
+    },
+    {
+      "country": "Cape Verde",
+      "continent": "Africa",
+      "cases": 11840,
+      "deaths": 113,
+      "population": 546388
+    },
+    {
+      "country": "Chile",
+      "continent": "South America",
+      "cases": 608973,
+      "deaths": 16608,
+      "population": 18054726
+    },
+    {
+      "country": "Colombia",
+      "continent": "South America",
+      "cases": 1642775,
+      "deaths": 43213,
+      "population": 49065615
+    },
+    {
+      "country": "Costa Rica",
+      "continent": "North America",
+      "cases": 169321,
+      "deaths": 2185,
+      "population": 4905769
+    },
+    {
+      "country": "Croatia",
+      "continent": "Europe",
+      "cases": 210837,
+      "deaths": 3920,
+      "population": 4125700
+    },
+    {
+      "country": "Cuba",
+      "continent": "North America",
+      "cases": 11863,
+      "deaths": 146,
+      "population": 11484636
+    },
+    {
+      "country": "Cyprus",
+      "continent": "Europe",
+      "cases": 22019,
+      "deaths": 119,
+      "population": 1179551
+    },
+    {
+      "country": "Denmark",
+      "continent": "Europe",
+      "cases": 164116,
+      "deaths": 1298,
+      "population": 5769603
+    },
+    {
+      "country": "Dominican Republic",
+      "continent": "North America",
+      "cases": 170785,
+      "deaths": 2414,
+      "population": 10766998
+    },
+    {
+      "country": "Ecuador",
+      "continent": "South America",
+      "cases": 212512,
+      "deaths": 14034,
+      "population": 16624858
+    },
+    {
+      "country": "El Salvador",
+      "continent": "North America",
+      "cases": 45960,
+      "deaths": 1327,
+      "population": 6377853
+    },
+    {
+      "country": "Estonia",
+      "continent": "Europe",
+      "cases": 27990,
+      "deaths": 229,
+      "population": 1315480
+    },
+    {
+      "country": "Ethiopia",
+      "continent": "Africa",
+      "cases": 124264,
+      "deaths": 1923,
+      "population": 104957438
+    },
+    {
+      "country": "Fiji",
+      "continent": "Oceania",
+      "cases": 49,
+      "deaths": 2,
+      "population": 905502
+    },
+    {
+      "country": "Finland",
+      "continent": "Europe",
+      "cases": 36107,
+      "deaths": 561,
+      "population": 5511303
+    },
+    {
+      "country": "France",
+      "continent": "Europe",
+      "cases": 2677666,
+      "deaths": 64759,
+      "population": 67118648
+    },
+    {
+      "country": "Ghana",
+      "continent": "Africa",
+      "cases": 54771,
+      "deaths": 335,
+      "population": 28833629
+    },
+    {
+      "country": "Greece",
+      "continent": "Europe",
+      "cases": 138850,
+      "deaths": 4838,
+      "population": 10760421
+    },
+    {
+      "country": "Guatemala",
+      "continent": "North America",
+      "cases": 138012,
+      "deaths": 4813,
+      "population": 16913503
+    },
+    {
+      "country": "Hungary",
+      "continent": "Europe",
+      "cases": 322514,
+      "deaths": 9537,
+      "population": 9781127
+    },
+    {
+      "country": "Iceland",
+      "continent": "Europe",
+      "cases": 5754,
+      "deaths": 29,
+      "population": 341284
+    },
+    {
+      "country": "India",
+      "continent": "Asia",
+      "cases": 10266674,
+      "deaths": 148738,
+      "population": 1339180127
+    },
+    {
+      "country": "Indonesia",
+      "continent": "Asia",
+      "cases": 743198,
+      "deaths": 22138,
+      "population": 263991379
+    },
+    {
+      "country": "Iran",
+      "continent": "Asia",
+      "cases": 1225142,
+      "deaths": 55223,
+      "population": 81162788
+    },
+    {
+      "country": "Iraq",
+      "continent": "Asia",
+      "cases": 595291,
+      "deaths": 12813,
+      "population": 38274618
+    },
+    {
+      "country": "Ireland",
+      "continent": "Europe",
+      "cases": 91779,
+      "deaths": 2237,
+      "population": 4813608
+    },
+    {
+      "country": "Israel",
+      "continent": "Asia",
+      "cases": 423262,
+      "deaths": 3325,
+      "population": 8712400
+    },
+    {
+      "country": "Italy",
+      "continent": "Europe",
+      "cases": 2107166,
+      "deaths": 74159,
+      "population": 60551416
+    },
+    {
+      "country": "Jamaica",
+      "continent": "North America",
+      "cases": 12827,
+      "deaths": 302,
+      "population": 2890299
+    },
+    {
+      "country": "Japan",
+      "continent": "Asia",
+      "cases": 235811,
+      "deaths": 3292,
+      "population": 126785797
+    },
+    {
+      "country": "Jordan",
+      "continent": "Asia",
+      "cases": 294494,
+      "deaths": 3834,
+      "population": 9702353
+    },
+    {
+      "country": "Kazakhstan",
+      "continent": "Asia",
+      "cases": 201196,
+      "deaths": 2761,
+      "population": 18037646
+    },
+    {
+      "country": "Kenya",
+      "continent": "Africa",
+      "cases": 96458,
+      "deaths": 1670,
+      "population": 49699862
+    },
+    {
+      "country": "Kuwait",
+      "continent": "Asia",
+      "cases": 150584,
+      "deaths": 934,
+      "population": 4136528
+    },
+    {
+      "country": "Latvia",
+      "continent": "Europe",
+      "cases": 40904,
+      "deaths": 635,
+      "population": 1940740
+    },
+    {
+      "country": "Libya",
+      "continent": "Africa",
+      "cases": 100277,
+      "deaths": 1478,
+      "population": 6374616
+    },
+    {
+      "country": "Lithuania",
+      "continent": "Europe",
+      "cases": 141955,
+      "deaths": 1796,
+      "population": 2827721
+    },
+    {
+      "country": "Luxembourg",
+      "continent": "Europe",
+      "cases": 46415,
+      "deaths": 495,
+      "population": 599449
+    },
+    {
+      "country": "Madagascar",
+      "continent": "Africa",
+      "cases": 17714,
+      "deaths": 261,
+      "population": 25570895
+    },
+    {
+      "country": "Malawi",
+      "continent": "Africa",
+      "cases": 6583,
+      "deaths": 189,
+      "population": 18622104
+    },
+    {
+      "country": "Malaysia",
+      "continent": "Asia",
+      "cases": 113010,
+      "deaths": 471,
+      "population": 31624264
+    },
+    {
+      "country": "Malta",
+      "continent": "Europe",
+      "cases": 12774,
+      "deaths": 219,
+      "population": 465292
+    },
+    {
+      "country": "Mauritania",
+      "continent": "Africa",
+      "cases": 14364,
+      "deaths": 347,
+      "population": 4420184
+    },
+    {
+      "country": "Mexico",
+      "continent": "North America",
+      "cases": 1426094,
+      "deaths": 125807,
+      "population": 129163276
+    },
+    {
+      "country": "Mongolia",
+      "continent": "Asia",
+      "cases": 1220,
+      "deaths": 1,
+      "population": 3075647
+    },
+    {
+      "country": "Morocco",
+      "continent": "Africa",
+      "cases": 439193,
+      "deaths": 7388,
+      "population": 35739580
+    },
+    {
+      "country": "Mozambique",
+      "continent": "Africa",
+      "cases": 18642,
+      "deaths": 166,
+      "population": 29668834
+    },
+    {
+      "country": "Myanmar",
+      "continent": "Asia",
+      "cases": 124630,
+      "deaths": 2682,
+      "population": 53370609
+    },
+    {
+      "country": "Namibia",
+      "continent": "Africa",
+      "cases": 23941,
+      "deaths": 205,
+      "population": 2533794
+    },
+    {
+      "country": "Nepal",
+      "continent": "Asia",
+      "cases": 260593,
+      "deaths": 1856,
+      "population": 29304998
+    },
+    {
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "cases": 2162,
+      "deaths": 25,
+      "population": 4793900
+    },
+    {
+      "country": "Nigeria",
+      "continent": "Africa",
+      "cases": 87607,
+      "deaths": 1289,
+      "population": 190886311
+    },
+    {
+      "country": "Norway",
+      "continent": "Europe",
+      "cases": 49567,
+      "deaths": 436,
+      "population": 5282223
+    },
+    {
+      "country": "Oman",
+      "continent": "Asia",
+      "cases": 128867,
+      "deaths": 1499,
+      "population": 4636262
+    },
+    {
+      "country": "Pakistan",
+      "continent": "Asia",
+      "cases": 482178,
+      "deaths": 10176,
+      "population": 197015955
+    },
+    {
+      "country": "Panama",
+      "continent": "North America",
+      "cases": 246790,
+      "deaths": 4022,
+      "population": 4098587
+    },
+    {
+      "country": "Paraguay",
+      "continent": "South America",
+      "cases": 107932,
+      "deaths": 2262,
+      "population": 6811297
+    },
+    {
+      "country": "Peru",
+      "continent": "South America",
+      "cases": 1015137,
+      "deaths": 37680,
+      "population": 32165485
+    },
+    {
+      "country": "Philippines",
+      "continent": "Asia",
+      "cases": 474064,
+      "deaths": 9244,
+      "population": 104918090
+    },
+    {
+      "country": "Poland",
+      "continent": "Europe",
+      "cases": 1294878,
+      "deaths": 28554,
+      "population": 37975841
+    },
+    {
+      "country": "Portugal",
+      "continent": "Europe",
+      "cases": 413678,
+      "deaths": 6906,
+      "population": 10293718
+    },
+    {
+      "country": "Qatar",
+      "continent": "Asia",
+      "cases": 143834,
+      "deaths": 245,
+      "population": 2639211
+    },
+    {
+      "country": "Romania",
+      "continent": "Europe",
+      "cases": 632263,
+      "deaths": 15767,
+      "population": 19586539
+    },
+    {
+      "country": "Russia",
+      "continent": "Asia",
+      "cases": 3127347,
+      "deaths": 56271,
+      "population": 144495044
+    },
+    {
+      "country": "Rwanda",
+      "continent": "Africa",
+      "cases": 8383,
+      "deaths": 92,
+      "population": 12208407
+    },
+    {
+      "country": "Saudi Arabia",
+      "continent": "Asia",
+      "cases": 362741,
+      "deaths": 6223,
+      "population": 32938213
+    },
+    {
+      "country": "Senegal",
+      "continent": "Africa",
+      "cases": 19140,
+      "deaths": 410,
+      "population": 15850567
+    },
+    {
+      "country": "Serbia",
+      "continent": "Europe",
+      "cases": 337923,
+      "deaths": 3211,
+      "population": 7022268
+    },
+    {
+      "country": "Slovakia",
+      "continent": "Europe",
+      "cases": 179543,
+      "deaths": 2138,
+      "population": 5439892
+    },
+    {
+      "country": "Slovenia",
+      "continent": "Europe",
+      "cases": 122152,
+      "deaths": 2697,
+      "population": 2066748
+    },
+    {
+      "country": "South Africa",
+      "continent": "Africa",
+      "cases": 1057161,
+      "deaths": 28469,
+      "population": 56717156
+    },
+    {
+      "country": "South Korea",
+      "continent": "Asia",
+      "cases": 61769,
+      "deaths": 917,
+      "population": 51466201
+    },
+    {
+      "country": "Sri Lanka",
+      "continent": "Asia",
+      "cases": 43299,
+      "deaths": 204,
+      "population": 21444000
+    },
+    {
+      "country": "Sweden",
+      "continent": "Europe",
+      "cases": 437379,
+      "deaths": 8727,
+      "population": 10067744
+    },
+    {
+      "country": "Switzerland",
+      "continent": "Europe",
+      "cases": 452296,
+      "deaths": 7645,
+      "population": 8466017
+    },
+    {
+      "country": "Thailand",
+      "continent": "Asia",
+      "cases": 7163,
+      "deaths": 63,
+      "population": 69037513
+    },
+    {
+      "country": "Togo",
+      "continent": "Africa",
+      "cases": 3633,
+      "deaths": 68,
+      "population": 7797694
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "continent": "North America",
+      "cases": 7150,
+      "deaths": 127,
+      "population": 1369125
+    },
+    {
+      "country": "Tunisia",
+      "continent": "Africa",
+      "cases": 139140,
+      "deaths": 4676,
+      "population": 11532127
+    },
+    {
+      "country": "Turkey",
+      "continent": "Asia",
+      "cases": 2208652,
+      "deaths": 20881,
+      "population": 80745020
+    },
+    {
+      "country": "Uganda",
+      "continent": "Africa",
+      "cases": 35216,
+      "deaths": 251,
+      "population": 42862958
+    },
+    {
+      "country": "Ukraine",
+      "continent": "Europe",
+      "cases": 1086997,
+      "deaths": 19281,
+      "population": 44831159
+    },
+    {
+      "country": "United Arab Emirates",
+      "continent": "Asia",
+      "cases": 207822,
+      "deaths": 669,
+      "population": 9400145
+    },
+    {
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "cases": 2496235,
+      "deaths": 73622,
+      "population": 66022273
+    },
+    {
+      "country": "United States",
+      "continent": "North America",
+      "cases": 20061903,
+      "deaths": 352882,
+      "population": 325719178
+    },
+    {
+      "country": "Uruguay",
+      "continent": "South America",
+      "cases": 19119,
+      "deaths": 181,
+      "population": 3456750
+    },
+    {
+      "country": "Vietnam",
+      "continent": "Asia",
+      "cases": 1465,
+      "deaths": 35,
+      "population": 95540800
+    },
+    {
+      "country": "Zambia",
+      "continent": "Africa",
+      "cases": 20725,
+      "deaths": 388,
+      "population": 17094130
+    },
+    {
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "cases": 13867,
+      "deaths": 363,
+      "population": 16529904
+    }
+  ],
+  "2021-01": [
+    {
+      "country": "Albania",
+      "continent": "Europe",
+      "cases": 78127,
+      "deaths": 1380,
+      "population": 2873457
+    },
+    {
+      "country": "Algeria",
+      "continent": "Africa",
+      "cases": 107339,
+      "deaths": 2891,
+      "population": 41318142
+    },
+    {
+      "country": "Argentina",
+      "continent": "South America",
+      "cases": 1927239,
+      "deaths": 47974,
+      "population": 44271041
+    },
+    {
+      "country": "Armenia",
+      "continent": "Europe",
+      "cases": 167026,
+      "deaths": 3080,
+      "population": 2930450
+    },
+    {
+      "country": "Australia",
+      "continent": "Oceania",
+      "cases": 28818,
+      "deaths": 909,
+      "population": 24598933
+    },
+    {
+      "country": "Austria",
+      "continent": "Europe",
+      "cases": 414398,
+      "deaths": 7721,
+      "population": 8809212
+    },
+    {
+      "country": "Bahrain",
+      "continent": "Asia",
+      "cases": 103057,
+      "deaths": 375,
+      "population": 1492584
+    },
+    {
+      "country": "Bangladesh",
+      "continent": "Asia",
+      "cases": 535139,
+      "deaths": 8127,
+      "population": 164669751
+    },
+    {
+      "country": "Belarus",
+      "continent": "Europe",
+      "cases": 248336,
+      "deaths": 1718,
+      "population": 9507875
+    },
+    {
+      "country": "Belgium",
+      "continent": "Europe",
+      "cases": 710153,
+      "deaths": 21092,
+      "population": 11372068
+    },
+    {
+      "country": "Bhutan",
+      "continent": "Asia",
+      "cases": 859,
+      "deaths": 1,
+      "population": 807610
+    },
+    {
+      "country": "Bolivia",
+      "continent": "South America",
+      "cases": 216835,
+      "deaths": 10379,
+      "population": 11051600
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "continent": "Europe",
+      "cases": 121497,
+      "deaths": 4679,
+      "population": 3507017
+    },
+    {
+      "country": "Bulgaria",
+      "continent": "Europe",
+      "cases": 218748,
+      "deaths": 9045,
+      "population": 7075991
+    },
+    {
+      "country": "Canada",
+      "continent": "North America",
+      "cases": 783695,
+      "deaths": 20041,
+      "population": 36708083
+    },
+    {
+      "country": "Cape Verde",
+      "continent": "Africa",
+      "cases": 14070,
+      "deaths": 134,
+      "population": 546388
+    },
+    {
+      "country": "Chile",
+      "continent": "South America",
+      "cases": 727109,
+      "deaths": 18452,
+      "population": 18054726
+    },
+    {
+      "country": "Colombia",
+      "continent": "South America",
+      "cases": 2094884,
+      "deaths": 53983,
+      "population": 49065615
+    },
+    {
+      "country": "Costa Rica",
+      "continent": "North America",
+      "cases": 193276,
+      "deaths": 2604,
+      "population": 4905769
+    },
+    {
+      "country": "Croatia",
+      "continent": "Europe",
+      "cases": 232426,
+      "deaths": 5027,
+      "population": 4125700
+    },
+    {
+      "country": "Cuba",
+      "continent": "North America",
+      "cases": 26686,
+      "deaths": 214,
+      "population": 11484636
+    },
+    {
+      "country": "Cyprus",
+      "continent": "Europe",
+      "cases": 30876,
+      "deaths": 199,
+      "population": 1179551
+    },
+    {
+      "country": "Denmark",
+      "continent": "Europe",
+      "cases": 199156,
+      "deaths": 2126,
+      "population": 5769603
+    },
+    {
+      "country": "Dominican Republic",
+      "continent": "North America",
+      "cases": 214060,
+      "deaths": 2666,
+      "population": 10766998
+    },
+    {
+      "country": "Ecuador",
+      "continent": "South America",
+      "cases": 250828,
+      "deaths": 14859,
+      "population": 16624858
+    },
+    {
+      "country": "El Salvador",
+      "continent": "North America",
+      "cases": 54966,
+      "deaths": 1623,
+      "population": 6377853
+    },
+    {
+      "country": "Estonia",
+      "continent": "Europe",
+      "cases": 44208,
+      "deaths": 419,
+      "population": 1315480
+    },
+    {
+      "country": "Ethiopia",
+      "continent": "Africa",
+      "cases": 137650,
+      "deaths": 2093,
+      "population": 104957438
+    },
+    {
+      "country": "Fiji",
+      "continent": "Oceania",
+      "cases": 55,
+      "deaths": 2,
+      "population": 905502
+    },
+    {
+      "country": "Finland",
+      "continent": "Europe",
+      "cases": 45238,
+      "deaths": 671,
+      "population": 5511303
+    },
+    {
+      "country": "France",
+      "continent": "Europe",
+      "cases": 3255920,
+      "deaths": 76201,
+      "population": 67118648
+    },
+    {
+      "country": "Ghana",
+      "continent": "Africa",
+      "cases": 67010,
+      "deaths": 416,
+      "population": 28833629
+    },
+    {
+      "country": "Greece",
+      "continent": "Europe",
+      "cases": 156957,
+      "deaths": 5796,
+      "population": 10760421
+    },
+    {
+      "country": "Guatemala",
+      "continent": "North America",
+      "cases": 159504,
+      "deaths": 5643,
+      "population": 16913503
+    },
+    {
+      "country": "Hungary",
+      "continent": "Europe",
+      "cases": 367586,
+      "deaths": 12524,
+      "population": 9781127
+    },
+    {
+      "country": "Iceland",
+      "continent": "Europe",
+      "cases": 6002,
+      "deaths": 29,
+      "population": 341284
+    },
+    {
+      "country": "India",
+      "continent": "Asia",
+      "cases": 10757610,
+      "deaths": 154392,
+      "population": 1339180127
+    },
+    {
+      "country": "Indonesia",
+      "continent": "Asia",
+      "cases": 1078314,
+      "deaths": 29998,
+      "population": 263991379
+    },
+    {
+      "country": "Iran",
+      "continent": "Asia",
+      "cases": 1417999,
+      "deaths": 57959,
+      "population": 81162788
+    },
+    {
+      "country": "Iraq",
+      "continent": "Asia",
+      "cases": 619636,
+      "deaths": 13047,
+      "population": 38274618
+    },
+    {
+      "country": "Ireland",
+      "continent": "Europe",
+      "cases": 196547,
+      "deaths": 3307,
+      "population": 4813608
+    },
+    {
+      "country": "Israel",
+      "continent": "Asia",
+      "cases": 643435,
+      "deaths": 4796,
+      "population": 8712400
+    },
+    {
+      "country": "Italy",
+      "continent": "Europe",
+      "cases": 2553032,
+      "deaths": 88516,
+      "population": 60551416
+    },
+    {
+      "country": "Jamaica",
+      "continent": "North America",
+      "cases": 15653,
+      "deaths": 350,
+      "population": 2890299
+    },
+    {
+      "country": "Japan",
+      "continent": "Asia",
+      "cases": 390166,
+      "deaths": 5753,
+      "population": 126785797
+    },
+    {
+      "country": "Jordan",
+      "continent": "Asia",
+      "cases": 326855,
+      "deaths": 4316,
+      "population": 9702353
+    },
+    {
+      "country": "Kazakhstan",
+      "continent": "Asia",
+      "cases": 235844,
+      "deaths": 3046,
+      "population": 18037646
+    },
+    {
+      "country": "Kenya",
+      "continent": "Africa",
+      "cases": 100773,
+      "deaths": 1763,
+      "population": 49699862
+    },
+    {
+      "country": "Kuwait",
+      "continent": "Asia",
+      "cases": 165257,
+      "deaths": 959,
+      "population": 4136528
+    },
+    {
+      "country": "Latvia",
+      "continent": "Europe",
+      "cases": 66241,
+      "deaths": 1195,
+      "population": 1940740
+    },
+    {
+      "country": "Libya",
+      "continent": "Africa",
+      "cases": 118631,
+      "deaths": 1877,
+      "population": 6374616
+    },
+    {
+      "country": "Lithuania",
+      "continent": "Europe",
+      "cases": 182543,
+      "deaths": 2808,
+      "population": 2827721
+    },
+    {
+      "country": "Luxembourg",
+      "continent": "Europe",
+      "cases": 50388,
+      "deaths": 577,
+      "population": 599449
+    },
+    {
+      "country": "Madagascar",
+      "continent": "Africa",
+      "cases": 19065,
+      "deaths": 281,
+      "population": 25570895
+    },
+    {
+      "country": "Malawi",
+      "continent": "Africa",
+      "cases": 23963,
+      "deaths": 702,
+      "population": 18622104
+    },
+    {
+      "country": "Malaysia",
+      "continent": "Asia",
+      "cases": 214959,
+      "deaths": 760,
+      "population": 31624264
+    },
+    {
+      "country": "Malta",
+      "continent": "Europe",
+      "cases": 17903,
+      "deaths": 267,
+      "population": 465292
+    },
+    {
+      "country": "Mauritania",
+      "continent": "Africa",
+      "cases": 16635,
+      "deaths": 422,
+      "population": 4420184
+    },
+    {
+      "country": "Mexico",
+      "continent": "North America",
+      "cases": 1864260,
+      "deaths": 158536,
+      "population": 129163276
+    },
+    {
+      "country": "Mongolia",
+      "continent": "Asia",
+      "cases": 1814,
+      "deaths": 2,
+      "population": 3075647
+    },
+    {
+      "country": "Morocco",
+      "continent": "Africa",
+      "cases": 471157,
+      "deaths": 8275,
+      "population": 35739580
+    },
+    {
+      "country": "Mozambique",
+      "continent": "Africa",
+      "cases": 38654,
+      "deaths": 367,
+      "population": 29668834
+    },
+    {
+      "country": "Myanmar",
+      "continent": "Asia",
+      "cases": 140145,
+      "deaths": 3131,
+      "population": 53370609
+    },
+    {
+      "country": "Namibia",
+      "continent": "Africa",
+      "cases": 33944,
+      "deaths": 352,
+      "population": 2533794
+    },
+    {
+      "country": "Nepal",
+      "continent": "Asia",
+      "cases": 270959,
+      "deaths": 2029,
+      "population": 29304998
+    },
+    {
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "cases": 2304,
+      "deaths": 25,
+      "population": 4793900
+    },
+    {
+      "country": "Nigeria",
+      "continent": "Africa",
+      "cases": 131242,
+      "deaths": 1586,
+      "population": 190886311
+    },
+    {
+      "country": "Norway",
+      "continent": "Europe",
+      "cases": 62966,
+      "deaths": 564,
+      "population": 5282223
+    },
+    {
+      "country": "Oman",
+      "continent": "Asia",
+      "cases": 134326,
+      "deaths": 1529,
+      "population": 4636262
+    },
+    {
+      "country": "Pakistan",
+      "continent": "Asia",
+      "cases": 546428,
+      "deaths": 11683,
+      "population": 197015955
+    },
+    {
+      "country": "Panama",
+      "continent": "North America",
+      "cases": 320379,
+      "deaths": 5270,
+      "population": 4098587
+    },
+    {
+      "country": "Paraguay",
+      "continent": "South America",
+      "cases": 133227,
+      "deaths": 2718,
+      "population": 6811297
+    },
+    {
+      "country": "Peru",
+      "continent": "South America",
+      "cases": 1138239,
+      "deaths": 41026,
+      "population": 32165485
+    },
+    {
+      "country": "Philippines",
+      "continent": "Asia",
+      "cases": 525618,
+      "deaths": 10749,
+      "population": 104918090
+    },
+    {
+      "country": "Poland",
+      "continent": "Europe",
+      "cases": 1513385,
+      "deaths": 37180,
+      "population": 37975841
+    },
+    {
+      "country": "Portugal",
+      "continent": "Europe",
+      "cases": 720516,
+      "deaths": 12482,
+      "population": 10293718
+    },
+    {
+      "country": "Qatar",
+      "continent": "Asia",
+      "cases": 151335,
+      "deaths": 248,
+      "population": 2639211
+    },
+    {
+      "country": "Romania",
+      "continent": "Europe",
+      "cases": 728743,
+      "deaths": 18335,
+      "population": 19586539
+    },
+    {
+      "country": "Russia",
+      "continent": "Asia",
+      "cases": 3808348,
+      "deaths": 72029,
+      "population": 144495044
+    },
+    {
+      "country": "Rwanda",
+      "continent": "Africa",
+      "cases": 15304,
+      "deaths": 196,
+      "population": 12208407
+    },
+    {
+      "country": "Saudi Arabia",
+      "continent": "Asia",
+      "cases": 368074,
+      "deaths": 6375,
+      "population": 32938213
+    },
+    {
+      "country": "Senegal",
+      "continent": "Africa",
+      "cases": 26523,
+      "deaths": 628,
+      "population": 15850567
+    },
+    {
+      "country": "Serbia",
+      "continent": "Europe",
+      "cases": 395263,
+      "deaths": 4020,
+      "population": 7022268
+    },
+    {
+      "country": "Slovakia",
+      "continent": "Europe",
+      "cases": 249913,
+      "deaths": 4642,
+      "population": 5439892
+    },
+    {
+      "country": "Slovenia",
+      "continent": "Europe",
+      "cases": 166473,
+      "deaths": 3503,
+      "population": 2066748
+    },
+    {
+      "country": "South Africa",
+      "continent": "Africa",
+      "cases": 1453761,
+      "deaths": 44164,
+      "population": 56717156
+    },
+    {
+      "country": "South Korea",
+      "continent": "Asia",
+      "cases": 78508,
+      "deaths": 1425,
+      "population": 51466201
+    },
+    {
+      "country": "Sri Lanka",
+      "continent": "Asia",
+      "cases": 64157,
+      "deaths": 316,
+      "population": 21444000
+    },
+    {
+      "country": "Sweden",
+      "continent": "Europe",
+      "cases": 566957,
+      "deaths": 11591,
+      "population": 10067744
+    },
+    {
+      "country": "Switzerland",
+      "continent": "Europe",
+      "cases": 521320,
+      "deaths": 9381,
+      "population": 8466017
+    },
+    {
+      "country": "Thailand",
+      "continent": "Asia",
+      "cases": 19618,
+      "deaths": 77,
+      "population": 69037513
+    },
+    {
+      "country": "Togo",
+      "continent": "Africa",
+      "cases": 5074,
+      "deaths": 77,
+      "population": 7797694
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "continent": "North America",
+      "cases": 7564,
+      "deaths": 134,
+      "population": 1369125
+    },
+    {
+      "country": "Tunisia",
+      "continent": "Africa",
+      "cases": 208885,
+      "deaths": 6754,
+      "population": 11532127
+    },
+    {
+      "country": "Turkey",
+      "continent": "Asia",
+      "cases": 2477463,
+      "deaths": 25993,
+      "population": 80745020
+    },
+    {
+      "country": "Uganda",
+      "continent": "Africa",
+      "cases": 39579,
+      "deaths": 324,
+      "population": 42862958
+    },
+    {
+      "country": "Ukraine",
+      "continent": "Europe",
+      "cases": 1261546,
+      "deaths": 23860,
+      "population": 44831159
+    },
+    {
+      "country": "United Arab Emirates",
+      "continent": "Asia",
+      "cases": 303609,
+      "deaths": 850,
+      "population": 9400145
+    },
+    {
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "cases": 3828187,
+      "deaths": 106367,
+      "population": 66022273
+    },
+    {
+      "country": "United States",
+      "continent": "North America",
+      "cases": 26187035,
+      "deaths": 448287,
+      "population": 325719178
+    },
+    {
+      "country": "Uruguay",
+      "continent": "South America",
+      "cases": 41738,
+      "deaths": 436,
+      "population": 3456750
+    },
+    {
+      "country": "Vietnam",
+      "continent": "Asia",
+      "cases": 1817,
+      "deaths": 35,
+      "population": 95540800
+    },
+    {
+      "country": "Zambia",
+      "continent": "Africa",
+      "cases": 54217,
+      "deaths": 763,
+      "population": 17094130
+    },
+    {
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "cases": 33388,
+      "deaths": 1217,
+      "population": 16529904
+    }
+  ],
+  "2021-02": [
+    {
+      "country": "Albania",
+      "continent": "Europe",
+      "cases": 107167,
+      "deaths": 1796,
+      "population": 2873457
+    },
+    {
+      "country": "Algeria",
+      "continent": "Africa",
+      "cases": 113092,
+      "deaths": 2983,
+      "population": 41318142
+    },
+    {
+      "country": "Argentina",
+      "continent": "South America",
+      "cases": 2107365,
+      "deaths": 51965,
+      "population": 44271041
+    },
+    {
+      "country": "Armenia",
+      "continent": "Europe",
+      "cases": 172058,
+      "deaths": 3192,
+      "population": 2930450
+    },
+    {
+      "country": "Australia",
+      "continent": "Oceania",
+      "cases": 28978,
+      "deaths": 909,
+      "population": 24598933
+    },
+    {
+      "country": "Austria",
+      "continent": "Europe",
+      "cases": 459440,
+      "deaths": 8561,
+      "population": 8809212
+    },
+    {
+      "country": "Bahrain",
+      "continent": "Asia",
+      "cases": 122394,
+      "deaths": 449,
+      "population": 1492584
+    },
+    {
+      "country": "Bangladesh",
+      "continent": "Asia",
+      "cases": 546216,
+      "deaths": 8408,
+      "population": 164669751
+    },
+    {
+      "country": "Belarus",
+      "continent": "Europe",
+      "cases": 287306,
+      "deaths": 1976,
+      "population": 9507875
+    },
+    {
+      "country": "Belgium",
+      "continent": "Europe",
+      "cases": 771511,
+      "deaths": 22077,
+      "population": 11372068
+    },
+    {
+      "country": "Bhutan",
+      "continent": "Asia",
+      "cases": 867,
+      "deaths": 1,
+      "population": 807610
+    },
+    {
+      "country": "Bolivia",
+      "continent": "South America",
+      "cases": 249010,
+      "deaths": 11649,
+      "population": 11051600
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "continent": "Europe",
+      "cases": 130979,
+      "deaths": 5071,
+      "population": 3507017
+    },
+    {
+      "country": "Bulgaria",
+      "continent": "Europe",
+      "cases": 247038,
+      "deaths": 10191,
+      "population": 7075991
+    },
+    {
+      "country": "Canada",
+      "continent": "North America",
+      "cases": 871694,
+      "deaths": 21990,
+      "population": 36708083
+    },
+    {
+      "country": "Cape Verde",
+      "continent": "Africa",
+      "cases": 15400,
+      "deaths": 147,
+      "population": 546388
+    },
+    {
+      "country": "Chile",
+      "continent": "South America",
+      "cases": 824625,
+      "deaths": 20572,
+      "population": 18054726
+    },
+    {
+      "country": "Colombia",
+      "continent": "South America",
+      "cases": 2251690,
+      "deaths": 59766,
+      "population": 49065615
+    },
+    {
+      "country": "Costa Rica",
+      "continent": "North America",
+      "cases": 204341,
+      "deaths": 2800,
+      "population": 4905769
+    },
+    {
+      "country": "Croatia",
+      "continent": "Europe",
+      "cases": 242973,
+      "deaths": 5526,
+      "population": 4125700
+    },
+    {
+      "country": "Cuba",
+      "continent": "North America",
+      "cases": 49779,
+      "deaths": 322,
+      "population": 11484636
+    },
+    {
+      "country": "Cyprus",
+      "continent": "Europe",
+      "cases": 34707,
+      "deaths": 231,
+      "population": 1179551
+    },
+    {
+      "country": "Denmark",
+      "continent": "Europe",
+      "cases": 211883,
+      "deaths": 2362,
+      "population": 5769603
+    },
+    {
+      "country": "Dominican Republic",
+      "continent": "North America",
+      "cases": 239617,
+      "deaths": 3100,
+      "population": 10766998
+    },
+    {
+      "country": "Ecuador",
+      "continent": "South America",
+      "cases": 286155,
+      "deaths": 15811,
+      "population": 16624858
+    },
+    {
+      "country": "El Salvador",
+      "continent": "North America",
+      "cases": 59866,
+      "deaths": 1854,
+      "population": 6377853
+    },
+    {
+      "country": "Estonia",
+      "continent": "Europe",
+      "cases": 65600,
+      "deaths": 589,
+      "population": 1315480
+    },
+    {
+      "country": "Ethiopia",
+      "continent": "Africa",
+      "cases": 159072,
+      "deaths": 2365,
+      "population": 104957438
+    },
+    {
+      "country": "Fiji",
+      "continent": "Oceania",
+      "cases": 59,
+      "deaths": 2,
+      "population": 905502
+    },
+    {
+      "country": "Finland",
+      "continent": "Europe",
+      "cases": 57672,
+      "deaths": 742,
+      "population": 5511303
+    },
+    {
+      "country": "France",
+      "continent": "Europe",
+      "cases": 3747263,
+      "deaths": 85741,
+      "population": 67118648
+    },
+    {
+      "country": "Ghana",
+      "continent": "Africa",
+      "cases": 84023,
+      "deaths": 607,
+      "population": 28833629
+    },
+    {
+      "country": "Greece",
+      "continent": "Europe",
+      "cases": 191100,
+      "deaths": 6504,
+      "population": 10760421
+    },
+    {
+      "country": "Guatemala",
+      "continent": "North America",
+      "cases": 174542,
+      "deaths": 6393,
+      "population": 16913503
+    },
+    {
+      "country": "Hungary",
+      "continent": "Europe",
+      "cases": 428599,
+      "deaths": 14974,
+      "population": 9781127
+    },
+    {
+      "country": "Iceland",
+      "continent": "Europe",
+      "cases": 6049,
+      "deaths": 29,
+      "population": 341284
+    },
+    {
+      "country": "India",
+      "continent": "Asia",
+      "cases": 11112241,
+      "deaths": 157157,
+      "population": 1339180127
+    },
+    {
+      "country": "Indonesia",
+      "continent": "Asia",
+      "cases": 1334634,
+      "deaths": 36166,
+      "population": 263991379
+    },
+    {
+      "country": "Iran",
+      "continent": "Asia",
+      "cases": 1631169,
+      "deaths": 60073,
+      "population": 81162788
+    },
+    {
+      "country": "Iraq",
+      "continent": "Asia",
+      "cases": 695489,
+      "deaths": 13406,
+      "population": 38274618
+    },
+    {
+      "country": "Ireland",
+      "continent": "Europe",
+      "cases": 219592,
+      "deaths": 4319,
+      "population": 4813608
+    },
+    {
+      "country": "Israel",
+      "continent": "Asia",
+      "cases": 775807,
+      "deaths": 5752,
+      "population": 8712400
+    },
+    {
+      "country": "Italy",
+      "continent": "Europe",
+      "cases": 2925265,
+      "deaths": 97699,
+      "population": 60551416
+    },
+    {
+      "country": "Jamaica",
+      "continent": "North America",
+      "cases": 23263,
+      "deaths": 422,
+      "population": 2890299
+    },
+    {
+      "country": "Japan",
+      "continent": "Asia",
+      "cases": 432090,
+      "deaths": 7889,
+      "population": 126785797
+    },
+    {
+      "country": "Jordan",
+      "continent": "Asia",
+      "cases": 391090,
+      "deaths": 4701,
+      "population": 9702353
+    },
+    {
+      "country": "Kazakhstan",
+      "continent": "Asia",
+      "cases": 262715,
+      "deaths": 3162,
+      "population": 18037646
+    },
+    {
+      "country": "Kenya",
+      "continent": "Africa",
+      "cases": 105973,
+      "deaths": 1856,
+      "population": 49699862
+    },
+    {
+      "country": "Kuwait",
+      "continent": "Asia",
+      "cases": 190852,
+      "deaths": 1083,
+      "population": 4136528
+    },
+    {
+      "country": "Latvia",
+      "continent": "Europe",
+      "cases": 86186,
+      "deaths": 1618,
+      "population": 1940740
+    },
+    {
+      "country": "Libya",
+      "continent": "Africa",
+      "cases": 133338,
+      "deaths": 2179,
+      "population": 6374616
+    },
+    {
+      "country": "Lithuania",
+      "continent": "Europe",
+      "cases": 199145,
+      "deaths": 3244,
+      "population": 2827721
+    },
+    {
+      "country": "Luxembourg",
+      "continent": "Europe",
+      "cases": 55110,
+      "deaths": 637,
+      "population": 599449
+    },
+    {
+      "country": "Madagascar",
+      "continent": "Africa",
+      "cases": 19831,
+      "deaths": 297,
+      "population": 25570895
+    },
+    {
+      "country": "Malawi",
+      "continent": "Africa",
+      "cases": 31945,
+      "deaths": 1044,
+      "population": 18622104
+    },
+    {
+      "country": "Malaysia",
+      "continent": "Asia",
+      "cases": 300752,
+      "deaths": 1130,
+      "population": 31624264
+    },
+    {
+      "country": "Malta",
+      "continent": "Europe",
+      "cases": 22482,
+      "deaths": 315,
+      "population": 465292
+    },
+    {
+      "country": "Mauritania",
+      "continent": "Africa",
+      "cases": 17207,
+      "deaths": 441,
+      "population": 4420184
+    },
+    {
+      "country": "Mexico",
+      "continent": "North America",
+      "cases": 2086938,
+      "deaths": 185715,
+      "population": 129163276
+    },
+    {
+      "country": "Mongolia",
+      "continent": "Asia",
+      "cases": 2952,
+      "deaths": 2,
+      "population": 3075647
+    },
+    {
+      "country": "Morocco",
+      "continent": "Africa",
+      "cases": 483654,
+      "deaths": 8623,
+      "population": 35739580
+    },
+    {
+      "country": "Mozambique",
+      "continent": "Africa",
+      "cases": 59350,
+      "deaths": 641,
+      "population": 29668834
+    },
+    {
+      "country": "Myanmar",
+      "continent": "Asia",
+      "cases": 141896,
+      "deaths": 3199,
+      "population": 53370609
+    },
+    {
+      "country": "Namibia",
+      "continent": "Africa",
+      "cases": 38845,
+      "deaths": 424,
+      "population": 2533794
+    },
+    {
+      "country": "Nepal",
+      "continent": "Asia",
+      "cases": 274143,
+      "deaths": 2774,
+      "population": 29304998
+    },
+    {
+      "country": "New Zealand",
+      "continent": "Oceania",
+      "cases": 2378,
+      "deaths": 26,
+      "population": 4793900
+    },
+    {
+      "country": "Nigeria",
+      "continent": "Africa",
+      "cases": 155657,
+      "deaths": 1907,
+      "population": 190886311
+    },
+    {
+      "country": "Norway",
+      "continent": "Europe",
+      "cases": 71006,
+      "deaths": 622,
+      "population": 5282223
+    },
+    {
+      "country": "Oman",
+      "continent": "Asia",
+      "cases": 141496,
+      "deaths": 1570,
+      "population": 4636262
+    },
+    {
+      "country": "Pakistan",
+      "continent": "Asia",
+      "cases": 581365,
+      "deaths": 12896,
+      "population": 197015955
+    },
+    {
+      "country": "Panama",
+      "continent": "North America",
+      "cases": 340915,
+      "deaths": 5845,
+      "population": 4098587
+    },
+    {
+      "country": "Paraguay",
+      "continent": "South America",
+      "cases": 159474,
+      "deaths": 3181,
+      "population": 6811297
+    },
+    {
+      "country": "Peru",
+      "continent": "South America",
+      "cases": 1323863,
+      "deaths": 46299,
+      "population": 32165485
+    },
+    {
+      "country": "Philippines",
+      "continent": "Asia",
+      "cases": 576352,
+      "deaths": 12318,
+      "population": 104918090
+    },
+    {
+      "country": "Poland",
+      "continent": "Europe",
+      "cases": 1706986,
+      "deaths": 43769,
+      "population": 37975841
+    },
+    {
+      "country": "Portugal",
+      "continent": "Europe",
+      "cases": 804562,
+      "deaths": 16317,
+      "population": 10293718
+    },
+    {
+      "country": "Qatar",
+      "continent": "Asia",
+      "cases": 163664,
+      "deaths": 258,
+      "population": 2639211
+    },
+    {
+      "country": "Romania",
+      "continent": "Europe",
+      "cases": 801994,
+      "deaths": 20350,
+      "population": 19586539
+    },
+    {
+      "country": "Russia",
+      "continent": "Asia",
+      "cases": 4198400,
+      "deaths": 84700,
+      "population": 144495044
+    },
+    {
+      "country": "Rwanda",
+      "continent": "Africa",
+      "cases": 18850,
+      "deaths": 261,
+      "population": 12208407
+    },
+    {
+      "country": "Saudi Arabia",
+      "continent": "Asia",
+      "cases": 377383,
+      "deaths": 6494,
+      "population": 32938213
+    },
+    {
+      "country": "Senegal",
+      "continent": "Africa",
+      "cases": 34520,
+      "deaths": 872,
+      "population": 15850567
+    },
+    {
+      "country": "Serbia",
+      "continent": "Europe",
+      "cases": 459259,
+      "deaths": 4443,
+      "population": 7022268
+    },
+    {
+      "country": "Slovakia",
+      "continent": "Europe",
+      "cases": 308083,
+      "deaths": 7189,
+      "population": 5439892
+    },
+    {
+      "country": "Slovenia",
+      "continent": "Europe",
+      "cases": 190081,
+      "deaths": 3836,
+      "population": 2066748
+    },
+    {
+      "country": "South Africa",
+      "continent": "Africa",
+      "cases": 1513393,
+      "deaths": 49993,
+      "population": 56717156
+    },
+    {
+      "country": "South Korea",
+      "continent": "Asia",
+      "cases": 90031,
+      "deaths": 1605,
+      "population": 51466201
+    },
+    {
+      "country": "Sri Lanka",
+      "continent": "Asia",
+      "cases": 83094,
+      "deaths": 464,
+      "population": 21444000
+    },
+    {
+      "country": "Sweden",
+      "continent": "Europe",
+      "cases": 657309,
+      "deaths": 12826,
+      "population": 10067744
+    },
+    {
+      "country": "Switzerland",
+      "continent": "Europe",
+      "cases": 554932,
+      "deaths": 9966,
+      "population": 8466017
+    },
+    {
+      "country": "Thailand",
+      "continent": "Asia",
+      "cases": 26031,
+      "deaths": 83,
+      "population": 69037513
+    },
+    {
+      "country": "Togo",
+      "continent": "Africa",
+      "cases": 6901,
+      "deaths": 84,
+      "population": 7797694
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "continent": "North America",
+      "cases": 7713,
+      "deaths": 139,
+      "population": 1369125
+    },
+    {
+      "country": "Tunisia",
+      "continent": "Africa",
+      "cases": 233277,
+      "deaths": 8001,
+      "population": 11532127
+    },
+    {
+      "country": "Turkey",
+      "continent": "Asia",
+      "cases": 2701588,
+      "deaths": 28569,
+      "population": 80745020
+    },
+    {
+      "country": "Uganda",
+      "continent": "Africa",
+      "cases": 40357,
+      "deaths": 334,
+      "population": 42862958
+    },
+    {
+      "country": "Ukraine",
+      "continent": "Europe",
+      "cases": 1395528,
+      "deaths": 27404,
+      "population": 44831159
+    },
+    {
+      "country": "United Arab Emirates",
+      "continent": "Asia",
+      "cases": 391524,
+      "deaths": 1221,
+      "population": 9400145
+    },
+    {
+      "country": "United Kingdom",
+      "continent": "Europe",
+      "cases": 4188827,
+      "deaths": 123083,
+      "population": 66022273
+    },
+    {
+      "country": "United States",
+      "continent": "North America",
+      "cases": 28605669,
+      "deaths": 513091,
+      "population": 325719178
+    },
+    {
+      "country": "Uruguay",
+      "continent": "South America",
+      "cases": 57994,
+      "deaths": 608,
+      "population": 3456750
+    },
+    {
+      "country": "Vietnam",
+      "continent": "Asia",
+      "cases": 2448,
+      "deaths": 35,
+      "population": 95540800
+    },
+    {
+      "country": "Zambia",
+      "continent": "Africa",
+      "cases": 78534,
+      "deaths": 1091,
+      "population": 17094130
+    },
+    {
+      "country": "Zimbabwe",
+      "continent": "Africa",
+      "cases": 36089,
+      "deaths": 1463,
+      "population": 16529904
+    }
+  ]
+}

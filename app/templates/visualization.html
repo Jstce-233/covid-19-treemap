@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>COVID-19 Visualization - Data Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="logo">🌍 COVID Insights</div>
+        <div>
+            <a href="/">Home</a>
+            <a href="/visualization">Visualization</a>
+            <a href="/contact">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="header">
+            <h1>📊 COVID-19 Treemap Analysis</h1>
+            <p>Explore COVID-19 cases across continents and countries over time</p>
+        </div>
+
+        <div id="info-box">
+            <strong>How to use:</strong> Select a continent and month to see the treemap update. Each rectangle represents a country, sized using the square root of reported cases. Hover over tiles for details, click for more information.
+        </div>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="continent-select">Select Continent:</label>
+                <select id="continent-select">
+                    <option value="">-- All Continents --</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <label for="month-select">Select Month:</label>
+                <select id="month-select">
+                    <option value="">-- Select Month --</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="treemap-container">
+            <svg id="treemap"></svg>
+        </div>
+
+        <div class="legend">
+            <h3>📈 How to Read This Visualization</h3>
+            <div class="legend-item">
+                <div class="legend-color" style="background-color: #3a5dfa;"></div>
+                <div class="legend-text"><strong>Rectangle Size:</strong> Square root of reported COVID-19 cases</div>
+            </div>
+            <div class="legend-item">
+                <div class="legend-color" style="background-color: #f63d3d;"></div>
+                <div class="legend-text"><strong>Rectangle Color:</strong> Reported deaths as a percentage of reported cases (blue to red within the current selection)</div>
+            </div>
+           
+        </div>
+    </div>
+
+    <footer>
+        <p> COVID-19 Global Analysis.  Data Visualization Assignment 2.</p>
+    </footer>
+
+    <!-- Load D3.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+    
+    <!-- Load our visualization script -->
+    <script src="{{ url_for('static', filename='js/visualization.js') }}"></script>
+</body>
+</html>
